@@ -1,7 +1,7 @@
 # [No.2] NGƯỠNG NĂM: KẾ HOẠCH SẢN XUẤT DEMO 2.5D / VN TRÊN GODOT 4
 
-> **Tác giả & Bản quyền:** Copyright © 2026–2027 **trieuwu** (`anhgo5k2@gmail.com`) — **All Rights Reserved** (xem [LICENSE](../../LICENSE)). Nghiêm cấm sao chép, phân phối lại, chuyển thể hoặc dùng để huấn luyện AI khi chưa được sự đồng ý bằng văn bản.  
-> **Tài liệu liên quan:** [concept_no2.md](./concept_no2.md) (Game Design & Narrative Bible) • [dialogue_and_scenes_no2.md](./dialogue_and_scenes_no2.md) (Kịch bản thoại mẫu & Flag rẽ nhánh).  
+> **Tác giả & Bản quyền:** Copyright © 2026–2027 **trieuwu** (`anhgo5k2@gmail.com`) — **All Rights Reserved** (xem [LICENSE](../../../LICENSE)). Nghiêm cấm sao chép, phân phối lại, chuyển thể hoặc dùng để huấn luyện AI khi chưa được sự đồng ý bằng văn bản.  
+> **Tài liệu liên quan:** [OVERVIEW.md](../OVERVIEW.md) (Bản tóm tắt chuẩn) • [design_bible.md](./design_bible.md) (Game Design & Narrative Bible) • [dialogue_scenes.md](./dialogue_scenes.md) (Kịch bản thoại mẫu & Flag rẽ nhánh).  
 > **Mục tiêu tài liệu:** Chốt kiến trúc kỹ thuật Godot 4, định hướng Art / Color Script / Audio, định mức tài nguyên (Asset Budget) và lộ trình cắt gọn cho **Team Numberous (4 Dev + 3 Art)** triển khai nhanh bản Demo 20–30 phút chơi.
 
 ---
@@ -48,7 +48,7 @@
 ## 4. Kiến Trúc Kỹ Thuật Godot 4 & Định Mức Sản Xuất (7 Thành Viên)
 
 ### 4.1. Cấu Trúc Thư Mục Project (Zero-Conflict Git)
-Tuân thủ quy chuẩn `project/` tại [03_godot4_tech_and_art_pipeline.md](../../docs/03_godot4_tech_and_art_pipeline.md):
+Tuân thủ quy chuẩn `project/` tại [03_godot4_tech_and_art_pipeline.md](../../../docs/planning/03_godot4_tech_and_art_pipeline.md):
 
 ```text
 project/

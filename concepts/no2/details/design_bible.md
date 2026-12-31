@@ -1,8 +1,8 @@
 # [No.2] NGƯỠNG NĂM: CHUYỆN Ở THỊ XÃ YÊN ĐỒI
 ## Game Design & Narrative Bible
 
-> **Tác giả & Bản quyền:** Copyright © 2026–2027 **trieuwu** (`anhgo5k2@gmail.com`) — **All Rights Reserved** (xem [LICENSE](../../LICENSE)). Nghiêm cấm sao chép, phân phối lại, chuyển thể hoặc dùng để huấn luyện AI khi chưa được sự đồng ý bằng văn bản.  
-> **Tài liệu liên quan:** [dialogue_and_scenes_no2.md](./dialogue_and_scenes_no2.md) (Kịch bản thoại mẫu 5 phân cảnh & Flag rẽ nhánh) • [demo_production_godot4.md](./demo_production_godot4.md) (Kiến trúc Godot 4, Color Script, Asset Budget & Phạm vi Demo 28–30 Tết).
+> **Tác giả & Bản quyền:** Copyright © 2026–2027 **trieuwu** (`anhgo5k2@gmail.com`) — **All Rights Reserved** (xem [LICENSE](../../../LICENSE)). Nghiêm cấm sao chép, phân phối lại, chuyển thể hoặc dùng để huấn luyện AI khi chưa được sự đồng ý bằng văn bản.  
+> **Tài liệu liên quan:** [OVERVIEW.md](../OVERVIEW.md) (Bản tóm tắt chuẩn) • [dialogue_scenes.md](./dialogue_scenes.md) (Kịch bản thoại mẫu 5 phân cảnh & Flag rẽ nhánh) • [production_godot4.md](./production_godot4.md) (Kiến trúc Godot 4, Color Script, Asset Budget & Phạm vi Demo 28–30 Tết).
 
 ---
 

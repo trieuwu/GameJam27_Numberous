@@ -1,7 +1,7 @@
 # [No.2] NGƯỠNG NĂM: KỊCH BẢN THOẠI MẪU & PHÂN CẢNH THỰC CHIẾN
 
-> **Tác giả & Bản quyền:** Copyright © 2026–2027 **trieuwu** (`anhgo5k2@gmail.com`) — **All Rights Reserved** (xem [LICENSE](../../LICENSE)). Nghiêm cấm sao chép, phân phối lại, chuyển thể hoặc dùng để huấn luyện AI khi chưa được sự đồng ý bằng văn bản.  
-> **Tài liệu liên quan:** [concept_no2.md](./concept_no2.md) (Game Design & Narrative Bible) • [demo_production_godot4.md](./demo_production_godot4.md) (Kế hoạch sản xuất Godot 4).  
+> **Tác giả & Bản quyền:** Copyright © 2026–2027 **trieuwu** (`anhgo5k2@gmail.com`) — **All Rights Reserved** (xem [LICENSE](../../../LICENSE)). Nghiêm cấm sao chép, phân phối lại, chuyển thể hoặc dùng để huấn luyện AI khi chưa được sự đồng ý bằng văn bản.  
+> **Tài liệu liên quan:** [OVERVIEW.md](../OVERVIEW.md) (Bản tóm tắt chuẩn) • [design_bible.md](./design_bible.md) (Game Design & Narrative Bible) • [production_godot4.md](./production_godot4.md) (Kế hoạch sản xuất Godot 4).  
 > **Mục tiêu tài liệu:** Cung cấp 5 phân cảnh mẫu hoàn chỉnh (đồng bộ 100% tên vật phẩm, chỉ số và Flag với `concept_no2.md`), sẵn sàng chuyển thẳng thành file `.dialogue` trong **Godot Dialogue Manager**.
 
 ---

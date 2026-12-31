@@ -1,7 +1,7 @@
 # Neo-Thăng Long 2822 — Vườn Địa Đàng & Ghost Runner
 
-> **Tác giả & Bản quyền:** Copyright © 2026–2027 **trieuwu** (`anhgo5k2@gmail.com`) — **All Rights Reserved** (xem [LICENSE](../../LICENSE)). Nghiêm cấm sao chép, phân phối lại, chuyển thể hoặc dùng để huấn luyện AI khi chưa được sự đồng ý bằng văn bản.  
-> **Nguồn nguyên bản:** Chuyển đổi nguyên văn 100% từ bản thảo gốc `game_Story_concept_no1.docx` (xem thêm bản phân tích chuyển thể tại [story_analysis.md](./story_analysis.md)).
+> **Tác giả & Bản quyền:** Copyright © 2026–2027 **trieuwu** (`anhgo5k2@gmail.com`) — **All Rights Reserved** (xem [LICENSE](../../../LICENSE)). Nghiêm cấm sao chép, phân phối lại, chuyển thể hoặc dùng để huấn luyện AI khi chưa được sự đồng ý bằng văn bản.  
+> **Nguồn nguyên bản:** Chuyển đổi nguyên văn 100% từ bản thảo gốc `game_Story_concept_no1.docx` (xem thêm bản phân tích chuyển thể tại [production_analysis.md](./production_analysis.md) · [Bản tóm tắt dễ đọc (OVERVIEW.md)](../OVERVIEW.md)).
 
 ---
 

@@ -2,8 +2,8 @@
 # TÀI LIỆU NGỮ CẢNH THIẾT KẾ BOSS
 ## Lore – Character Concepts – Phases – Skills – Combat Mechanics
 
-> **Tác giả & Bản quyền:** Copyright © 2026–2027 **trieuwu** (`anhgo5k2@gmail.com`) — **All Rights Reserved** (xem [LICENSE](../../LICENSE)). Nghiêm cấm sao chép, phân phối lại, chuyển thể hoặc dùng để huấn luyện AI khi chưa được sự đồng ý bằng văn bản.  
-> **Tài liệu mở rộng:** [narrative_and_themes_no3.md](./narrative_and_themes_no3.md) (Mạch liên kết kiểu *Cuphead*, Death-Screen Quotes & Hệ thống Bài học) • [boss_combat_bible_no3.md](./boss_combat_bible_no3.md) (Ngoại hình, Storyboard, Telegraph/Hitbox, Co-op Sinh Viên, Sân đấu & Audio) • [game_analysis.md](./game_analysis.md) (Phân tích sản xuất Godot 4, Cut List Jam 60h & So sánh `no1` vs `no2` vs `no3`).
+> **Tác giả & Bản quyền:** Copyright © 2026–2027 **trieuwu** (`anhgo5k2@gmail.com`) — **All Rights Reserved** (xem [LICENSE](../../../LICENSE)). Nghiêm cấm sao chép, phân phối lại, chuyển thể hoặc dùng để huấn luyện AI khi chưa được sự đồng ý bằng văn bản.  
+> **Tài liệu mở rộng:** [OVERVIEW.md](../OVERVIEW.md) (Bản tóm tắt chuẩn) • [narrative_themes.md](./narrative_themes.md) (Mạch liên kết kiểu *Cuphead*, Death-Screen Quotes & Hệ thống Bài học) • [boss_combat_bible.md](./boss_combat_bible.md) (Ngoại hình, Storyboard, Telegraph/Hitbox, Co-op Sinh Viên, Sân đấu & Audio) • [production_godot4.md](./production_godot4.md) (Phân tích sản xuất Godot 4, Cut List Jam 60h & So sánh `no1` vs `no2` vs `no3`).
 
 ---
 

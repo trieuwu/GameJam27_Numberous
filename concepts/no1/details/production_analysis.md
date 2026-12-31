@@ -1,7 +1,7 @@
 # [No.1] Phân Tích Chuyển Thể Cốt Truyện: *Neo-Thăng Long 2822 — Vườn Địa Đàng & Ghost Runner*
 
-> **Tác giả & Bản quyền:** Copyright © 2026–2027 **trieuwu** (`anhgo5k2@gmail.com`) — **All Rights Reserved** (xem [LICENSE](../../LICENSE)). Nghiêm cấm sao chép, phân phối lại, chuyển thể hoặc dùng để huấn luyện AI khi chưa được sự đồng ý bằng văn bản.  
-> **Nguồn phân tích:** [story_no1.md](./story_no1.md) (~6.100 từ, 155 đoạn — truyện ngắn đoạt giải Nhì).  
+> **Tác giả & Bản quyền:** Copyright © 2026–2027 **trieuwu** (`anhgo5k2@gmail.com`) — **All Rights Reserved** (xem [LICENSE](../../../LICENSE)). Nghiêm cấm sao chép, phân phối lại, chuyển thể hoặc dùng để huấn luyện AI khi chưa được sự đồng ý bằng văn bản.  
+> **Nguồn phân tích:** [story_full.md](./story_full.md) (~6.100 từ, 155 đoạn — truyện ngắn đoạt giải Nhì).  
 > **Mục tiêu tài liệu:** Đánh giá toàn diện tiềm năng chuyển thể câu chuyện thành một **game cốt truyện (Narrative-Driven Game)** — phân tích cấu trúc truyện, tuyến nhân vật, thế giới quan, các cơ chế tương tác sinh ra từ lore, định hướng Vibe / Art / Màu sắc / Âm thanh và các phương án phạm vi triển khai (Full Indie, Vertical Slice, hoặc cắt lát cho Jam).
 
 ---
@@ -229,7 +229,7 @@ Vibe của câu chuyện là sự va chạm dữ dội giữa **2 thái cực**:
 > - **Đô thị ngầm Neo-Thăng Long:** Tường bê tông loang ẩm mốc, ngõ hẹp chằng chịt dây cáp, bảng hiệu tiếng Việt nhòe ánh neon.
 
 ### 6.2. Đề Xuất Phong Cách Thị Giác (Tối ưu cho Godot 4 & Tinh thần "Anti-AI Slop")
-Liên hệ trực tiếp với định hướng đồ họa thủ công trong [01_visual_styles_and_anti_ai_slop.md](../../docs/01_visual_styles_and_anti_ai_slop.md), có **2 phong cách ăn khớp 10/10** với câu chuyện này:
+Liên hệ trực tiếp với định hướng đồ họa thủ công trong [01_visual_styles_and_anti_ai_slop.md](../../../docs/planning/01_visual_styles_and_anti_ai_slop.md), có **2 phong cách ăn khớp 10/10** với câu chuyện này:
 
 1. **Ứng viên #1 (Đỉnh nhất cho Mood & Khả thi sản xuất): 3D Pixel Art / PSX Lo-Fi Atmospheric *(kiểu SIGNALIS × Mouthwashing)***
    - **Cách dựng trên Godot 4:** Low-poly sắc cạnh + Texture vẽ tay/photo-bash độ phân giải thấp (128–256px) + SubViewport pixel hóa có kiểm soát (`480×270` hoặc `640×360`) + Bayer Dithering + Ánh sáng tương phản mạnh (Chiaroscuro) + Lớp UI võng mạc sắc nét ở độ phân giải gốc.

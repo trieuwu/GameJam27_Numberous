@@ -1,8 +1,8 @@
 # [No.3] MẠCH LIÊN KẾT CỐT TRUYỆN, THOẠI KHỊA KIỂU *CUPHEAD* & HỆ THỐNG BÀI HỌC
 ## *AI BOSS RUSH – THE ARTIFICIAL NIGHTMARE*
 
-> **Tác giả & Bản quyền:** Copyright © 2026–2027 **trieuwu** (`anhgo5k2@gmail.com`) — **All Rights Reserved** (xem [LICENSE](../../LICENSE)).  
-> **Liên kết tài liệu `no3`:** [concept_no3.md](./concept_no3.md) (15 Nguyên tắc bảo toàn) • [boss_combat_bible_no3.md](./boss_combat_bible_no3.md) (Combat & Co-op) • [game_analysis.md](./game_analysis.md) (Godot 4 & Jam 60h)  
+> **Tác giả & Bản quyền:** Copyright © 2026–2027 **trieuwu** (`anhgo5k2@gmail.com`) — **All Rights Reserved** (xem [LICENSE](../../../LICENSE)).  
+> **Liên kết tài liệu `no3`:** [OVERVIEW.md](../OVERVIEW.md) (Bản tóm tắt chuẩn) • [concept_bible.md](./concept_bible.md) (15 Nguyên tắc bảo toàn) • [boss_combat_bible.md](./boss_combat_bible.md) (Combat & Co-op) • [production_godot4.md](./production_godot4.md) (Godot 4 & Jam 60h)  
 > **Triết lý kể chuyện:** **KHÔNG viết tiểu thuyết hay cắt cảnh thoại dài dòng.** Toàn bộ liên kết câu chuyện và bài học được đóng gói đúng tinh thần *Cuphead*: **4 trang sách tranh mở màn (`30 giây`) + 1 câu mở/kết mỗi Boss + Câu khịa màn hình thua (`Death-Screen Quotes`) + Cú kết `STOP GENERATION` giàu sức nặng!**
 
 ---

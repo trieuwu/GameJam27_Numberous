@@ -1,0 +1,1750 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Team Numberous — So Sánh Trực Quan 3 Hướng Concept (No.1 · No.2 · No.3)</title>
+  <style>
+    :root {
+      --bg: #0c0e13;
+      --bg-soft: #12151d;
+      --card: #161a24;
+      --card-2: #1d2230;
+      --border: #283042;
+      --border-strong: #39445e;
+      --text: #f3efe6;
+      --muted: #9aa5bb;
+      --accent: #ff5e3a;
+      --mint: #3ee6b0;
+      --gold: #f6c453;
+      --blue: #5fa8ff;
+
+      /* Concept signature colors */
+      --c1: #ef233c;
+      --c1-soft: rgba(239, 35, 60, 0.14);
+      --c1-alt: #ff9f1c;
+
+      --c2: #f4a261;
+      --c2-soft: rgba(244, 162, 97, 0.14);
+      --c2-alt: #38bdf8;
+
+      --c3: #f6c453;
+      --c3-soft: rgba(246, 196, 83, 0.14);
+      --c3-alt: #ff3ea5;
+
+      --font-sans: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      --font-mono: "Cascadia Code", "JetBrains Mono", Consolas, monospace;
+      --radius: 16px;
+      --shadow: 0 18px 42px rgba(0, 0, 0, 0.38);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.022) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.022) 1px, transparent 1px);
+      background-size: 44px 44px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Sticky Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(12, 14, 19, 0.86);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 64px;
+      flex-wrap: wrap;
+      padding: 8px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      font-size: 16px;
+    }
+
+    .brand-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      background: linear-gradient(135deg, var(--accent), var(--gold));
+      box-shadow: 0 0 12px rgba(255, 94, 58, 0.6);
+    }
+
+    .brand span.sub {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--muted);
+      font-weight: 600;
+      padding: 3px 8px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+      padding: 7px 12px;
+      border-radius: 9px;
+      transition: all 0.16s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+      background: var(--card);
+    }
+
+    .nav-cta {
+      background: rgba(255, 94, 58, 0.14) !important;
+      color: #ff9178 !important;
+      border: 1px solid rgba(255, 94, 58, 0.35);
+    }
+
+    .nav-cta:hover {
+      background: rgba(255, 94, 58, 0.24) !important;
+      color: #fff !important;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 52px 0 36px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-top {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+
+    .kicker {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: clamp(32px, 4.4vw, 52px);
+      line-height: 1.08;
+      letter-spacing: -0.028em;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+
+    .hero-desc {
+      max-width: 720px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    /* Mode Switcher */
+    .mode-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      min-width: 290px;
+    }
+
+    .mode-label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+    }
+
+    .mode-toggle {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      background: var(--bg);
+      padding: 4px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+
+    .mode-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 9px 12px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .mode-btn.active {
+      background: linear-gradient(135deg, var(--accent), #ff7c3a);
+      color: #fff;
+      box-shadow: 0 4px 16px rgba(255, 94, 58, 0.35);
+    }
+
+    .hero-banner {
+      margin-top: 22px;
+      background: linear-gradient(90deg, rgba(62, 230, 176, 0.08), rgba(95, 168, 255, 0.06));
+      border: 1px solid rgba(62, 230, 176, 0.25);
+      border-radius: 12px;
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 14px;
+    }
+
+    .hero-banner strong { color: var(--mint); }
+
+    /* Sections */
+    section {
+      padding: 44px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+
+    h2 {
+      font-size: clamp(22px, 2.6vw, 30px);
+      letter-spacing: -0.02em;
+      font-weight: 800;
+    }
+
+    .section-sub {
+      color: var(--muted);
+      font-size: 14px;
+      margin-top: 4px;
+    }
+
+    /* Concept Cards Grid */
+    .cards-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .concept-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .concept-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-strong);
+    }
+
+    .concept-card.recommended {
+      border-color: var(--mint);
+      box-shadow: 0 0 0 1px rgba(62, 230, 176, 0.35), var(--shadow);
+    }
+
+    .card-banner {
+      padding: 20px 22px 18px;
+      position: relative;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .card-banner.no1 {
+      background: radial-gradient(circle at 85% 15%, rgba(239, 35, 60, 0.32), transparent 55%),
+                  linear-gradient(135deg, #1b1218 0%, #161a24 100%);
+    }
+
+    .card-banner.no2 {
+      background: radial-gradient(circle at 85% 15%, rgba(244, 162, 97, 0.28), transparent 55%),
+                  radial-gradient(circle at 15% 95%, rgba(56, 189, 248, 0.16), transparent 50%),
+                  linear-gradient(135deg, #1d1a16 0%, #161a24 100%);
+    }
+
+    .card-banner.no3 {
+      background: radial-gradient(circle at 85% 15%, rgba(255, 62, 165, 0.26), transparent 55%),
+                  radial-gradient(circle at 20% 90%, rgba(246, 196, 83, 0.22), transparent 50%),
+                  linear-gradient(135deg, #1d1a13 0%, #161a24 100%);
+    }
+
+    .badge-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+
+    .pill {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .pill.c1 { background: var(--c1-soft); color: #ff6b7d; border: 1px solid rgba(239,35,60,0.4); }
+    .pill.c2 { background: var(--c2-soft); color: #f9bd8b; border: 1px solid rgba(244,162,97,0.4); }
+    .pill.c3 { background: var(--c3-soft); color: #ffe08a; border: 1px solid rgba(246,196,83,0.4); }
+    .pill.rec { background: rgba(62, 230, 176, 0.18); color: var(--mint); border: 1px solid rgba(62, 230, 176, 0.5); }
+
+    .card-title {
+      font-size: 22px;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 4px;
+    }
+
+    .card-subtitle {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .card-body {
+      padding: 20px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      flex: 1;
+    }
+
+    .pitch {
+      font-size: 14px;
+      color: #e4e0d8;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .meta-item {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 11px;
+    }
+
+    .meta-k {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+      margin-bottom: 2px;
+    }
+
+    .meta-v {
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    /* Ratio bar */
+    .ratio-wrap {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+
+    .ratio-labels {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      margin-bottom: 6px;
+      color: var(--muted);
+    }
+
+    .ratio-labels strong { color: var(--text); }
+
+    .ratio-bar {
+      height: 8px;
+      border-radius: 999px;
+      background: #252b3b;
+      overflow: hidden;
+      display: flex;
+    }
+
+    .ratio-story { background: var(--blue); height: 100%; }
+    .ratio-action { background: var(--accent); height: 100%; }
+
+    /* Color Swatches */
+    .palette-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .swatch {
+      flex: 1;
+      height: 28px;
+      border-radius: 7px;
+      border: 1px solid rgba(255,255,255,0.16);
+      position: relative;
+      cursor: pointer;
+      transition: transform 0.15s ease;
+    }
+
+    .swatch:hover { transform: scale(1.08); z-index: 2; }
+    .swatch-caption {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 5px;
+      font-family: var(--font-mono);
+      min-height: 16px;
+    }
+
+    /* Pros & Risk */
+    .pro-risk {
+      display: grid;
+      gap: 8px;
+      font-size: 13px;
+    }
+
+    .box-pro {
+      background: rgba(62, 230, 176, 0.07);
+      border: 1px solid rgba(62, 230, 176, 0.22);
+      border-radius: 10px;
+      padding: 9px 11px;
+    }
+
+    .box-risk {
+      background: rgba(255, 94, 58, 0.07);
+      border: 1px solid rgba(255, 94, 58, 0.22);
+      border-radius: 10px;
+      padding: 9px 11px;
+    }
+
+    .scope-chip {
+      background: var(--card-2);
+      border: 1px dashed var(--border-strong);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 13px;
+    }
+
+    .scope-chip strong { color: var(--gold); }
+
+    .card-actions {
+      padding: 14px 22px 20px;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      border-top: 1px solid var(--border);
+      background: rgba(12, 14, 19, 0.35);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 9px 13px;
+      border-radius: 9px;
+      border: 1px solid var(--border-strong);
+      background: var(--card-2);
+      color: var(--text);
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .btn:hover { background: #262e42; border-color: #556488; }
+    .btn-primary {
+      background: var(--text);
+      color: #0e1015;
+      border-color: transparent;
+      flex: 1;
+    }
+    .btn-primary:hover { background: #fff; }
+
+    /* Radar + Bars section */
+    .viz-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+
+    .legend-row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .legend-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .legend-pill.dim { opacity: 0.35; }
+    .legend-dot { width: 10px; height: 10px; border-radius: 50%; }
+
+    .radar-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 330px;
+    }
+
+    .bars-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .bar-group-title {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .bar-group-title span.hint {
+      font-weight: 400;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .mini-bars {
+      display: grid;
+      gap: 5px;
+    }
+
+    .mini-bar-row {
+      display: grid;
+      grid-template-columns: 44px 1fr 34px;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .track {
+      height: 8px;
+      border-radius: 999px;
+      background: var(--bg);
+      overflow: hidden;
+    }
+
+    .fill {
+      height: 100%;
+      border-radius: 999px;
+      transition: width 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Role Tabs */
+    .tabs {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .tab-btn {
+      appearance: none;
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      font-weight: 700;
+      padding: 11px 18px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .tab-btn:hover { color: var(--text); border-color: var(--border-strong); }
+    .tab-btn.active {
+      background: rgba(95, 168, 255, 0.15);
+      border-color: var(--blue);
+      color: #fff;
+    }
+
+    .role-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .role-card h3 {
+      font-size: 17px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .role-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 14px;
+      color: #dfd9cf;
+    }
+
+    .role-list li {
+      padding-left: 16px;
+      position: relative;
+    }
+
+    .role-list li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--mint);
+      font-weight: 900;
+    }
+
+    /* Comparison Table */
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 780px;
+      font-size: 14px;
+    }
+
+    th, td {
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    thead th {
+      background: var(--card-2);
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      font-family: var(--font-mono);
+    }
+
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: rgba(255,255,255,0.02); }
+    td.crit { font-weight: 700; color: var(--muted); width: 175px; }
+
+    /* Decision Helper + Vote Board */
+    .decision-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 24px;
+    }
+
+    .goal-btns {
+      display: grid;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .goal-btn {
+      text-align: left;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      color: var(--text);
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .goal-btn:hover, .goal-btn.active {
+      border-color: var(--mint);
+      background: rgba(62, 230, 176, 0.08);
+    }
+
+    .goal-btn strong { display: block; font-size: 15px; margin-bottom: 3px; }
+    .goal-btn span { font-size: 13px; color: var(--muted); }
+
+    .goal-result {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: var(--card-2);
+      border-left: 4px solid var(--mint);
+      font-size: 14px;
+    }
+
+    /* Vote table */
+    .vote-slots {
+      display: grid;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .vote-row {
+      display: grid;
+      grid-template-columns: 145px 1fr;
+      align-items: center;
+      gap: 10px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 12px;
+    }
+
+    .slot-name { font-size: 13px; font-weight: 700; }
+    .slot-name small { display: block; font-weight: 400; font-size: 11px; color: var(--muted); }
+
+    .vote-choices {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+    }
+
+    .vbtn {
+      padding: 7px 8px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+
+    .vbtn:hover { color: var(--text); border-color: var(--border-strong); }
+    .vbtn.v1.on { background: var(--c1-soft); color: #ff7a8a; border-color: var(--c1); }
+    .vbtn.v2.on { background: var(--c2-soft); color: #ffc596; border-color: var(--c2); }
+    .vbtn.v3.on { background: var(--c3-soft); color: #ffe494; border-color: var(--c3); }
+
+    .tally {
+      margin-top: 16px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .tally-box {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      text-align: center;
+    }
+
+    .tally-num { font-size: 24px; font-weight: 800; font-family: var(--font-mono); }
+    .tally-lbl { font-size: 12px; color: var(--muted); }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 7, 10, 0.78);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal {
+      background: var(--card);
+      border: 1px solid var(--border-strong);
+      border-radius: 18px;
+      max-width: 780px;
+      width: 100%;
+      max-height: 88vh;
+      overflow-y: auto;
+      box-shadow: 0 28px 80px rgba(0,0,0,0.65);
+    }
+
+    .modal-head {
+      padding: 20px 24px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      position: sticky;
+      top: 0;
+      background: var(--card);
+      z-index: 2;
+    }
+
+    .modal-body {
+      padding: 22px 24px;
+      display: grid;
+      gap: 16px;
+      font-size: 14px;
+    }
+
+    .modal-block {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+
+    .modal-block h4 {
+      font-size: 13px;
+      font-family: var(--font-mono);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+
+    footer {
+      padding: 32px 0 48px;
+      color: var(--muted);
+      font-size: 13px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    @media (max-width: 1024px) {
+      .cards-3, .viz-grid, .decision-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .vote-row { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <div class="brand">
+        <div class="brand-dot"></div>
+        <span>TEAM NUMBEROUS</span>
+        <span class="sub">CONCEPT LAB · GAME JAM 2027</span>
+      </div>
+      <div class="nav-links">
+        <a href="#overview">3 Concept</a>
+        <a href="#radar">Biểu đồ điểm</a>
+        <a href="#roles">Art / Non-Tech / Dev</a>
+        <a href="#matrix">Bảng so sánh</a>
+        <a href="#decision">Vote chốt hướng</a>
+        <a href="../docs/slides/01_kickoff_deck.html" class="nav-cta">▶ Slide Kickoff</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container">
+      <div class="hero-top">
+        <div>
+          <div class="kicker">Deliberate Human Craft · 7 Thành Viên (4 Dev + 3 Art)</div>
+          <h1>So Sánh Trực Quan 3 Hướng Game</h1>
+          <p class="hero-desc">
+            Trang tổng quan chuẩn hóa cho cả <strong>Art, Non-Tech và Dev</strong> cùng xem nhanh 3 hướng ý tưởng
+            (<strong>No.1</strong>, <strong>No.2</strong>, <strong>No.3</strong>) trên cùng một hệ quy chiếu — từ cảm giác chơi,
+            bảng màu, khối lượng vẽ/code cho tới phương án cắt gọn 60 giờ Offline Game Jam.
+          </p>
+        </div>
+
+        <div class="mode-box">
+          <div class="mode-label">Chế độ đánh giá mục tiêu</div>
+          <div class="mode-toggle" role="tablist">
+            <button class="mode-btn active" id="btnModeJam" onclick="setMode('jam')">⏱️ Game Jam 60h</button>
+            <button class="mode-btn" id="btnModeFull" onclick="setMode('full')">🚀 Full Indie</button>
+          </div>
+          <div style="font-size:12px;color:var(--muted);" id="modeCaption">
+            Đang chấm điểm theo tiêu chí <strong>60 giờ Offline Jam (24/01–26/01)</strong>.
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-banner" id="heroRecommendation">
+        <div>
+          <strong>Gợi ý nhanh cho Game Jam 60h:</strong>
+          <span id="recText"><strong>No.3 — AI Boss Rush</strong> dẫn đầu về tốc độ "vào là vui" (10 giây vào trận), cực cháy khi chơi Co-op 2 người tại chỗ và khớp 100% tuyên ngôn Anti-AI Slop.</span>
+        </div>
+        <a href="#decision" class="btn">Chốt & Vote ngay ↓</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- SECTION 1: 3 CONCEPT CARDS -->
+    <section id="overview">
+      <div class="section-head">
+        <div>
+          <h2>1. Tổng Quan 3 Hướng Ý Tưởng (Cùng 1 Form Chuẩn)</h2>
+          <p class="section-sub">Rê chuột vào các ô màu (Color Script) để xem mã màu HEX & không khí từng cảnh. Bấm <strong>Xem nhanh</strong> để đọc tóm tắt đầy đủ ngay tại đây.</p>
+        </div>
+      </div>
+
+      <div class="cards-3" id="conceptCards"></div>
+    </section>
+
+    <!-- SECTION 2: RADAR + SCORE BARS -->
+    <section id="radar">
+      <div class="section-head">
+        <div>
+          <h2>2. Biểu Đồ Đánh Giá 6 Trục Thực Chiến</h2>
+          <p class="section-sub">Bấm vào tên từng Concept trên chú thích để bật/tắt hoặc so riêng 2 ứng viên. Điểm tự động đổi theo chế độ <strong>Jam 60h / Full Indie</strong>.</p>
+        </div>
+      </div>
+
+      <div class="viz-grid">
+        <div class="panel">
+          <div class="legend-row" id="radarLegend">
+            <button class="legend-pill" data-c="no1" onclick="toggleSeries('no1')">
+              <span class="legend-dot" style="background:var(--c1)"></span> No.1 Neo-Thăng Long
+            </button>
+            <button class="legend-pill" data-c="no2" onclick="toggleSeries('no2')">
+              <span class="legend-dot" style="background:var(--c2)"></span> No.2 Ngưỡng Năm
+            </button>
+            <button class="legend-pill" data-c="no3" onclick="toggleSeries('no3')">
+              <span class="legend-dot" style="background:var(--c3)"></span> No.3 AI Boss Rush
+            </button>
+          </div>
+          <div class="radar-wrap">
+            <svg id="radarSvg" viewBox="0 0 420 360" width="100%" height="340" aria-label="Biểu đồ Radar so sánh 3 concept"></svg>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="bars-list" id="scoreBars"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: ROLE-BASED VIEW -->
+    <section id="roles">
+      <div class="section-head">
+        <div>
+          <h2>3. Góc Nhìn Theo Vai Trò Trong Team</h2>
+          <p class="section-sub">Chọn đúng nhóm của bạn để xem công việc thực tế, niềm vui khi làm và rủi ro cần tránh ở cả 3 hướng.</p>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" onclick="setRole('art', this)">🎨 Team Art (3 người)</button>
+        <button class="tab-btn" onclick="setRole('nontech', this)">🧭 Non-Tech / Design / Narrative</button>
+        <button class="tab-btn" onclick="setRole('dev', this)">⚙️ Team Dev (4 người)</button>
+      </div>
+
+      <div class="cards-3" id="roleCards"></div>
+    </section>
+
+    <!-- SECTION 4: FULL MATRIX -->
+    <section id="matrix">
+      <div class="section-head">
+        <div>
+          <h2>4. Bảng So Sánh Trực Diện Toàn Bộ Tiêu Chí</h2>
+          <p class="section-sub">Đặt cả 3 hướng cạnh nhau không thuật ngữ khó hiểu để cả team phản biện minh bạch trong buổi họp.</p>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Tiêu chí</th>
+              <th style="color:#ff7a8a;">No.1 · Neo-Thăng Long 2822</th>
+              <th style="color:#ffc596;">No.2 · Ngưỡng Năm (Yên Đồi)</th>
+              <th style="color:#ffe494;">No.3 · AI Boss Rush</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="crit">Thể loại dễ hiểu</td>
+              <td>Phiêu lưu cốt truyện điện ảnh pha sinh tồn & giải đố Boss</td>
+              <td>Đi phố 2.5D + Visual Novel / Mô phỏng đời sống Tết đa nhân vật</td>
+              <td>Hành động Đấu Trùm (Boss Rush) 2D màn hình ngang kiểu <em>Cuphead</em></td>
+            </tr>
+            <tr>
+              <td class="crit">Cảm giác chủ đạo</td>
+              <td>U tối, cô độc, bi tráng — đối lập rỉ sét & biển hoa đỏ diễm lệ</td>
+              <td>Ban ngày hài bựa, thả thính ấm áp ↔ Ban đêm cua gắt tâm linh rợn gáy</td>
+              <td>Hài hước, châm biếm, điên loạn, phấn khích — cười hét giữa mưa đạn</td>
+            </tr>
+            <tr>
+              <td class="crit">Game tham chiếu</td>
+              <td><em>SIGNALIS × INSIDE × Mouthwashing</em></td>
+              <td><em>Summertime Saga × Tiệm Phở Anh Hai × Until Then</em></td>
+              <td><em>Cuphead × Meme AI & Sinh viên chạy deadline</em></td>
+            </tr>
+            <tr>
+              <td class="crit">Tỉ lệ Chữ / Hành động</td>
+              <td>50% Kể chuyện & Không khí / 50% Di chuyển & Giải đố</td>
+              <td>75% Thoại, Lịch trình & Quan hệ / 25% Đi phố & Minigame</td>
+              <td>5% Câu khịa mở màn / 95% Bắn, Né, Parry & Đấu Trùm</td>
+            </tr>
+            <tr>
+              <td class="crit">Số người chơi</td>
+              <td>1 người (Chơi đơn nhập tâm)</td>
+              <td>1 người (Chơi lại mở 5 Ending & tuyến tình cảm)</td>
+              <td><strong>1 – 2 người Local Co-op chung máy</strong> (cứu hồn nhau cực vui)</td>
+            </tr>
+            <tr>
+              <td class="crit">Phong cách Art</td>
+              <td>3D Pixel/PSX Lo-Fi <em>hoặc</em> Cel-Shaded Mực đen tương phản cao</td>
+              <td>Phông phố 2.5D 3 lớp + Portrait 2D nhiều biểu cảm + Color LUT 4 buổi</td>
+              <td>Hoạt hình cổ điển 1930s dùng Cutout Rig 12fps + Shader viền mực rung</td>
+            </tr>
+            <tr>
+              <td class="crit">Khối lượng kịch bản</td>
+              <td>Rất lớn (đã có sẵn truyện gốc ~6.100 từ)</td>
+              <td>Rất lớn (nhiều tuyến nhân vật, 5 cảnh thoại mẫu đã viết sẵn)</td>
+              <td>Rất nhỏ (chỉ câu Intro, tên chiêu thức & bảng điểm GPA)</td>
+            </tr>
+            <tr>
+              <td class="crit">Bản cắt cho Jam 60h</td>
+              <td>1 lát cắt 8–10 phút: Vườn Hoa đỏ + cơ chế <em>Tự gây đau chống ảo giác</em></td>
+              <td>2 ngày (29–30 Tết), 4 địa điểm, 5 nhân vật đinh, 1 Minigame, 3 Ending</td>
+              <td><strong>Trọn vẹn 100% 1 Boss (ChatGPT 26 chữ cái)</strong> + Co-op 2P + GPA</td>
+            </tr>
+            <tr>
+              <td class="crit">Bản Full Indie</td>
+              <td>Game 2–3 giờ trọn vẹn 5 Hồi + Boss Sát Thánh 4 pha (đậm nghệ thuật)</td>
+              <td>10 ngày Tết (26 Tết – Mùng 5), đủ 4 Tứ Quan & trọn tuyến Romance</td>
+              <td>5 Boss AI + Trùm cuối <em>The Collective</em> + 4 vũ khí + 3 độ khó</td>
+            </tr>
+            <tr>
+              <td class="crit">Rủi ro lớn nhất</td>
+              <td>Dễ thành "tường chữ" ở Hồi 1; tốn animation cơ thể hư hại dần</td>
+              <td>Nhiều thoại & biểu cảm; giám khảo Jam chơi ngắn dễ chưa kịp tới cú cua đêm</td>
+              <td>Nếu cảm giác nhảy/bắn (Game Feel) bị sượng hoặc tham vẽ nhiều Boss sẽ vỡ scope</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION 5: DECISION HELPER & LIVE VOTE -->
+    <section id="decision" style="border-bottom:none;">
+      <div class="section-head">
+        <div>
+          <h2>5. Trợ Lý Chọn Hướng & Bảng Vote Trực Tiếp 7 Thành Viên</h2>
+          <p class="section-sub">Dùng trực tiếp ngay trong buổi họp team — phiếu bầu được tự động lưu trên trình duyệt.</p>
+        </div>
+      </div>
+
+      <div class="decision-grid">
+        <div class="panel">
+          <h3 style="margin-bottom:4px;">Nếu ưu tiên số 1 của team là...</h3>
+          <p style="font-size:13px;color:var(--muted);">Bấm vào mục tiêu bạn thấy quan trọng nhất:</p>
+
+          <div class="goal-btns">
+            <button class="goal-btn active" onclick="pickGoal('jam', this)">
+              <strong>🏆 Cháy nhất tại Offline Game Jam 60h & dễ viral quốc tế</strong>
+              <span>Ai ghé bàn cũng chơi thử 2 người ngay, 10 giây là cười hét, ít chữ.</span>
+            </button>
+            <button class="goal-btn" onclick="pickGoal('viet', this)">
+              <strong>🏮 Đánh mạnh thị trường Việt / Streamer / Dịp Tết & thích vẽ 2D Character</strong>
+              <span>Thoại đời mặn mà, hài bựa thả thính rồi cua gắt sang tâm linh, nhiều Ending.</span>
+            </button>
+            <button class="goal-btn" onclick="pickGoal('art', this)">
+              <strong>🎬 Tác phẩm nghệ thuật sâu sắc & Case Study Portfolio Tech/Env Art</strong>
+              <span>Cốt truyện Việt-Biopunk có sẵn chiều sâu bi tráng, màu sắc điện ảnh cực mạnh.</span>
+            </button>
+          </div>
+
+          <div class="goal-result" id="goalResult">
+            <strong>👉 Đề xuất số 1: No.3 — AI Boss Rush (Phương án 60h: 100% Boss ChatGPT 26 chữ cái).</strong><br />
+            Ít chữ nhất, tận dụng tối đa 4 Dev làm Game Feel & Co-op 2P, 3 Art tập trung dồn lực làm 1 Boss siêu bóng bẩy bằng kỹ thuật Cutout 12fps + Shader 1930s.
+          </div>
+        </div>
+
+        <div class="panel">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+            <div>
+              <h3 style="margin-bottom:2px;">🗳️ Bảng Vote 7 Thành Viên Team Numberous</h3>
+              <p style="font-size:12px;color:var(--muted);">Mỗi người bấm chọn hướng mình thích nhất trong buổi họp.</p>
+            </div>
+            <button class="btn" onclick="resetVotes()" style="font-size:12px;padding:6px 10px;">Đặt lại phiếu</button>
+          </div>
+
+          <div class="vote-slots" id="voteSlots"></div>
+
+          <div class="tally">
+            <div class="tally-box">
+              <div class="tally-num" style="color:#ff7a8a;" id="tNo1">0</div>
+              <div class="tally-lbl">No.1 Neo-Thăng Long</div>
+            </div>
+            <div class="tally-box">
+              <div class="tally-num" style="color:#ffc596;" id="tNo2">0</div>
+              <div class="tally-lbl">No.2 Ngưỡng Năm</div>
+            </div>
+            <div class="tally-box">
+              <div class="tally-num" style="color:#ffe494;" id="tNo3">0</div>
+              <div class="tally-lbl">No.3 AI Boss Rush</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="container">
+    <div>
+      <strong>Team Numberous</strong> · Game Jam 2027 · Bản quyền nội dung <code>concepts/</code> thuộc về <strong>trieuwu</strong> (All Rights Reserved).
+    </div>
+    <div style="display:flex;gap:14px;flex-wrap:wrap;">
+      <a href="../README.md" style="text-decoration:underline;">README.md</a>
+      <a href="../TEAM.md" style="text-decoration:underline;">TEAM.md</a>
+      <a href="../docs/slides/01_kickoff_deck.html" style="text-decoration:underline;">Slide Kickoff</a>
+      <a href="./CONCEPT_TEMPLATE.md" style="text-decoration:underline;">Form chuẩn Concept</a>
+    </div>
+  </footer>
+
+  <!-- QUICK PREVIEW MODAL -->
+  <div class="modal-backdrop" id="modalBackdrop" onclick="closeModal(event)">
+    <div class="modal" onclick="event.stopPropagation()">
+      <div class="modal-head">
+        <div>
+          <div class="kicker" style="margin-bottom:2px;" id="mKicker">CONCEPT</div>
+          <h3 id="mTitle" style="font-size:20px;">Title</h3>
+        </div>
+        <button class="btn" onclick="closeModal()">✕ Đóng</button>
+      </div>
+      <div class="modal-body" id="mBody"></div>
+    </div>
+  </div>
+
+  <script>
+    const CONCEPTS = [
+      {
+        id: 'no1',
+        code: 'NO.1',
+        pillClass: 'c1',
+        bannerClass: 'no1',
+        color: '#ef233c',
+        title: 'Neo-Thăng Long 2822',
+        subtitle: 'Vườn Địa Đàng & Ghost Runner · Việt-Biopunk',
+        pitch: 'Nữ lính đánh thuê cơ khí Lyra chui xuống tầng sâu nhất của Neo-Thăng Long để hái nhành hoa anh túc biến dị — nơi hương hoa ru ngủ con người chết mòn trong ký ức đẹp, buộc cô tự gây đau để tỉnh táo.',
+        genre: 'Phiêu lưu cốt truyện điện ảnh',
+        players: '1 người (Chơi đơn)',
+        storyPct: 50,
+        actionPct: 50,
+        pro: 'Cốt truyện gốc đã hoàn chỉnh (~6.100 từ), chất Việt-Biopunk độc bản, Color Script chuyển từ hầm tối → biển hoa đỏ → xám tro 1 đóa đỏ cực điện ảnh.',
+        risk: 'Hồi 1 dễ bị dài chữ; nhiều cảnh & animation cơ thể vỡ nát nếu không cắt gọn cho Jam 60h.',
+        jamScope: '1 lát cắt 8–10 phút: Vườn Hoa đỏ + cơ chế Tự gây đau chống ảo giác + đoạn bò về.',
+        fullScope: 'Game 2–3 giờ trọn vẹn 5 Hồi + Boss giải đố Sát Thánh 4 pha + tùy chọn 3 Ending.',
+        overviewUrl: './no1/OVERVIEW.md',
+        detailsUrl: './no1/details/production_analysis.md',
+        palette: [
+          { hex: '#0D0F12', label: 'Ống cống dầu đen' },
+          { hex: '#5A189A', label: 'Neon tím Tầng hầm 21' },
+          { hex: '#FF9F1C', label: 'Tóc vàng cam Lyra' },
+          { hex: '#D90429', label: 'Biển anh túc đỏ rực' },
+          { hex: '#8D99AE', label: 'Tro xám đoạn bò về' }
+        ],
+        modal: {
+          loop: 'Đi sâu qua 5 tầng lòng đất → Chui bụng robot & bò qua màng ăn mòn giáp → Cân bằng Đau vs. Ảo giác trong Vườn Hoa → Đánh Boss giải đố 4 pha bằng Virus Sóng → Bò về với 1 nhành hoa ngậm trong miệng.',
+          cast: 'Lyra (tóc vàng cam nổi bật, mặt nạ lọc khí) · Ghosthost / Phạm Nhật Quang (vest cũ, mắt mạch xanh, 1 tay thịt) · Boss Sát Thánh 10m · Biển Anh Túc.',
+          art: '3D Pixel/PSX Lo-Fi (kiểu SIGNALIS × Mouthwashing) hoặc Graphic Ink Cel-Shaded tương phản cao. Nhạc Dark Industrial pha đàn bầu/sáo trúc băng từ cũ.',
+          files: [
+            { name: 'OVERVIEW.md (Bản chuẩn dễ đọc)', path: './no1/OVERVIEW.md' },
+            { name: 'story_full.md (Truyện gốc ~6.100 từ)', path: './no1/details/story_full.md' },
+            { name: 'production_analysis.md (Phân tích 5 hồi & 7 cơ chế)', path: './no1/details/production_analysis.md' }
+          ]
+        }
+      },
+      {
+        id: 'no2',
+        code: 'NO.2',
+        pillClass: 'c2',
+        bannerClass: 'no2',
+        color: '#f4a261',
+        title: 'Ngưỡng Năm: Yên Đồi',
+        subtitle: '2.5D Đi Phố × Visual Novel / Life-Sim Tết',
+        pitch: 'Sinh viên nợ 2 môn, ví còn 150k về quê ăn Tết, vừa chạy kèo kiếm tiền, tán gái, né họ hàng — vừa phải phá âm mưu "kiểm toán cõi âm" của Tứ Quan Hành Niên trước 00:00 Giao thừa.',
+        genre: '2.5D + VN / Life-Sim đa tuyến',
+        players: '1 người (5 Ending)',
+        storyPct: 75,
+        actionPct: 25,
+        pro: 'Cú cua 65% hài bựa đời thường ↔ 35% tâm linh đô thị cực duyên; siêu hợp streamer & thị trường Việt; Art 2D Portrait + 2.5D thân thiện artist.',
+        risk: 'Rất nhiều thoại và biểu cảm nhân vật; trong 60h Jam giám khảo chơi ngắn dễ chưa kịp tới đoạn rợn gáy ban đêm.',
+        jamScope: '2 ngày (29–30 Tết), 4 địa điểm, 5 nhân vật chính, 1 Minigame Pha Trà Chanh & 3 Ending.',
+        fullScope: 'Demo 28–30 Tết (5 Ending) → Bản Full 10 ngày Tết đủ 4 Tứ Quan & trọn Romance.',
+        overviewUrl: './no2/OVERVIEW.md',
+        detailsUrl: './no2/details/design_bible.md',
+        palette: [
+          { hex: '#F3E8D2', label: 'Nắng sáng chợ Tết' },
+          { hex: '#F4A261', label: 'Chiều cam quất/đào' },
+          { hex: '#1D2D44', label: 'Tối quán net & bàn nhậu' },
+          { hex: '#0B0F14', label: 'Khuya ranh giới tâm linh' },
+          { hex: '#DC2626', label: 'Sắc đỏ Tứ Quan & pháo hoa' }
+        ],
+        modal: {
+          loop: 'Chọn khung giờ (Sáng/Chiều/Tối/Khuya) trên Điện thoại Yên Đồi Hub → Đi phố 2.5D nhặt đồ & gặp NPC → Chơi Minigame Trà Chanh / Bầu Cua / Đỡ Đạn Họ Hàng → Gom 4 chứng cứ cho Phiên Kiểm Toán Giao Thừa.',
+          cast: 'Khoa (SV ví 150k) · Khánh Béo (quán trà chanh) · Thảo Linh (tiệm vàng mã) · Chị Vy (quán net) · Bố Hùng & Minh Châu · Anh Trực Shipper · Quan Lục Bộ & Quan Trừ Tịch.',
+          art: '6 dải phố 2.5D 3 lớp tái dùng qua 4 khung giờ bằng Color LUT + Portrait 2D nhiều biểu cảm + 3–4 CG sự kiện đinh. Âm thanh ban ngày sôi động, đêm khuya cắt đột ngột về 0 dB.',
+          files: [
+            { name: 'OVERVIEW.md (Bản chuẩn dễ đọc)', path: './no2/OVERVIEW.md' },
+            { name: 'design_bible.md (Lore, 6 địa điểm, 10 NPC, 5 Ending)', path: './no2/details/design_bible.md' },
+            { name: 'dialogue_scenes.md (5 phân cảnh thoại mẫu)', path: './no2/details/dialogue_scenes.md' },
+            { name: 'production_godot4.md (Kế hoạch Demo & Asset Budget)', path: './no2/details/production_godot4.md' }
+          ]
+        }
+      },
+      {
+        id: 'no3',
+        code: 'NO.3',
+        pillClass: 'c3',
+        bannerClass: 'no3',
+        color: '#f6c453',
+        title: 'AI Boss Rush',
+        subtitle: 'The Artificial Nightmare · Cuphead-style Co-op',
+        pitch: 'Hai sinh viên chạy deadline cầm Bàn phím cơ & Bút Wacom bắn tan xác 6 Boss AI châm biếm theo phong cách hoạt hình 1930s — từ ChatGPT 26 chữ cái, Claude đẻ Roblox Slop tới Grok spam Mosaic!',
+        genre: 'Boss Rush 2D Co-op Hành động',
+        players: '1 – 2 người (Co-op)',
+        storyPct: 5,
+        actionPct: 95,
+        pro: '3 giây vào trận, 10 giây cười phá lên! 0% tường chữ, chơi 2 người tại Offline Jam cực cháy, clip 15s sẵn sàng viral toàn cầu.',
+        risk: 'Rủi ro quá tải Art nếu tham vẽ tay frame-by-frame nhiều Boss; bắt buộc giữ Game Feel & Hitbox cực nhạy.',
+        jamScope: 'Trọn vẹn 100% 1 Boss (ChatGPT 26 chữ cái + Nhà máy chữ + Fact Check) + Co-op 2P + GPA.',
+        fullScope: 'Trọn bộ 5 Boss AI + Trùm cuối The Collective + 4 vũ khí Sinh Viên + 3 độ khó + Co-op 2P/4P.',
+        overviewUrl: './no3/OVERVIEW.md',
+        detailsUrl: './no3/details/concept_bible.md',
+        palette: [
+          { hex: '#EDE4D3', label: 'Nền giấy cổ màu nước' },
+          { hex: '#141414', label: 'Viền mực 1930s đậm' },
+          { hex: '#F6C453', label: 'Sắc vàng cổ điển & GPA' },
+          { hex: '#5FA8FF', label: 'Năng lượng & Vũ khí SV' },
+          { hex: '#FF3EA5', label: 'Độc quyền Đạn Parry Hồng' }
+        ],
+        modal: {
+          loop: 'Chọn Sinh Viên (1P/2P Co-op) → Bấm vào Boss → Bắn 8 hướng, Nhảy, Dash & Parry đạn màu Hồng Neon để tích chiêu cuối + cứu hồn đồng đội → Qua các Phase leo thang → Nhận bảng điểm GPA.',
+          cast: '2 Sinh Viên chạy deadline · Boss 01 ChatGPT (26 chữ A–Z) · Boss 02 Claude (Đập sửa sàn đấu & Roblox Slop) · Boss 03 Gemini (Sao đôi & Đảo trọng lực) · Boss 04 DeepSeek · Boss 05 Grok (Mosaic) · Boss 06 The Collective.',
+          art: 'Hoạt hình cổ điển 1930s KHÔNG vẽ frame-by-frame toàn bộ: dùng Cutout/Bone2D khóa 12fps + Shader viền mực rung (Line Boil) + Hạt phim cũ. Nhạc Big Band Jazz rộn ràng.',
+          files: [
+            { name: 'OVERVIEW.md (Bản chuẩn dễ đọc)', path: './no3/OVERVIEW.md' },
+            { name: 'concept_bible.md (15 Nguyên tắc & 6 Boss gốc)', path: './no3/details/concept_bible.md' },
+            { name: 'boss_combat_bible.md (Combat, Animation & Co-op)', path: './no3/details/boss_combat_bible.md' },
+            { name: 'narrative_themes.md (Mạch liên kết & Death Quotes)', path: './no3/details/narrative_themes.md' },
+            { name: 'production_godot4.md (Kỹ thuật Godot 4 & Cut List 60h)', path: './no3/details/production_godot4.md' }
+          ]
+        }
+      }
+    ];
+
+    const AXES = [
+      { key: 'fun', label: 'Vào là vui (10s)', hint: 'Tốc độ gây ấn tượng ngay khi bấm Play' },
+      { key: 'story', label: 'Chiều sâu truyện', hint: 'Cảm xúc, nhân vật & thế giới quan' },
+      { key: 'scope', label: 'Độ khả thi', hint: 'Khả năng làm sạch đẹp không vỡ deadline' },
+      { key: 'art', label: 'Thân thiện 3 Art', hint: 'Độ dễ chia việc & tái sử dụng cho 3 Artist' },
+      { key: 'viral', label: 'Viral & Demo/Co-op', hint: 'Dễ cắt clip, stream hoặc chơi thử tại chỗ' },
+      { key: 'cv', label: 'Sức nặng CV Senior', hint: 'Độ "xịn" khi làm Case Study portfolio' }
+    ];
+
+    const SCORES = {
+      jam: {
+        no1: [3.2, 5.0, 3.0, 3.4, 3.2, 4.8],
+        no2: [3.4, 4.7, 3.3, 4.4, 4.1, 4.1],
+        no3: [5.0, 2.5, 4.7, 4.0, 5.0, 4.9]
+      },
+      full: {
+        no1: [3.9, 5.0, 4.1, 3.8, 3.8, 5.0],
+        no2: [4.3, 4.9, 4.4, 4.7, 4.8, 4.4],
+        no3: [5.0, 3.2, 4.2, 3.9, 5.0, 5.0]
+      }
+    };
+
+    const ROLE_DATA = {
+      art: [
+        {
+          id: 'no1', title: 'No.1 · Neo-Thăng Long 2822', tag: 'Mạnh Environment & Lighting', pill: 'c1',
+          items: [
+            'Phong cách 3D Pixel / PSX Lo-Fi hoặc Ink Cel-Shaded cực nghệ thuật.',
+            'Điểm sướng tay nhất: dựng đối lập cực gắt (Hầm tối rỉ sét ↔ Biển hoa đỏ ↔ Xám tro 1 đóa đỏ).',
+            'Khối lượng nặng ở nhân vật Lyra hư hại dần & Boss Mecha cao 10m.',
+            'Mẹo 60h: Dựng 1 Look-Dev Diorama Vườn Hoa + xác Mecha dùng chung modular props.'
+          ]
+        },
+        {
+          id: 'no2', title: 'No.2 · Ngưỡng Năm (Yên Đồi)', tag: 'Mạnh 2D Character & Mood', pill: 'c2',
+          items: [
+            'Không cần làm 3D 360°: chỉ dựng dải phố 2.5D 3 lớp + Portrait 2D nhiều biểu cảm.',
+            'Điểm sướng tay nhất: vẽ dàn nhân vật Việt đời thường giàu cá tính & 3–4 CG đắt giá.',
+            'Dùng 1 bộ lọc màu (Color LUT) biến cùng 1 con phố thành 4 buổi Sáng/Chiều/Tối/Khuya.',
+            'Lưu ý: nhiều nhân vật nên cần khóa số biểu cảm chuẩn (4–5 sắc thái/người).'
+          ]
+        },
+        {
+          id: 'no3', title: 'No.3 · AI Boss Rush', tag: 'Mạnh Animation & Key Art', pill: 'c3',
+          items: [
+            'Hoạt hình 1930s kiểu Cuphead — độ nhận diện & chất thủ công cao ngất ngưởng.',
+            'Bí quyết sống sót cho 3 Art: dùng Cutout/Bone2D khóa 12fps + Shader viền mực rung, TUYỆT ĐỐI KHÔNG vẽ tay từng frame cho nhiều Boss.',
+            'Trong 60h dồn 100% lực vẽ 1 Boss ChatGPT (26 chữ cái có mắt mũi riêng) siêu bóng bẩy.',
+            'Quy tắc màu rõ: nền màu nước trầm, đạn Parry giữ độc quyền Hồng Neon #FF3EA5.'
+          ]
+        }
+      ],
+      nontech: [
+        {
+          id: 'no1', title: 'No.1 · Neo-Thăng Long 2822', tag: 'Chạm cảm xúc sâu & Nghệ thuật', pill: 'c1',
+          items: [
+            'Cốt truyện gốc ~6.100 từ đã rất chắc tay, mang triết lý sâu (bản ngã, hoài niệm, đau đớn để tỉnh táo).',
+            'Phù hợp người chơi thích thưởng thức không khí như xem phim điện ảnh (INSIDE, SIGNALIS).',
+            'Cần biên tập lại Hồi 1 để người chơi "được chơi" thay vì đọc đoạn giải thích quá dài.',
+            'Hợp làm dự án tâm huyết sau Jam hoặc săn giải Best Narrative / Best Art.'
+          ]
+        },
+        {
+          id: 'no2', title: 'No.2 · Ngưỡng Năm (Yên Đồi)', tag: 'Gần gũi, Hài bựa & Dễ viral Việt', pill: 'c2',
+          items: [
+            'Bất kỳ ai ở Việt Nam đọc 30 giây cũng thấy quen: ví 150k, quán trà chanh, né họ hàng, bầu cua.',
+            'Cú chuyển tông ban ngày hài/thả thính → ban đêm tâm linh rợn gáy rất hút streamer & TikTok Việt.',
+            '5 Ending (có Troll Ending) tạo giá trị bàn tán và chơi lại cao.',
+            'Điểm cần canh: lượng kịch bản lớn, cần người Narrative chốt nhịp nhanh nếu đưa vào 60h Jam.'
+          ]
+        },
+        {
+          id: 'no3', title: 'No.3 · AI Boss Rush', tag: '0% Tường chữ · 100% Giải trí', pill: 'c3',
+          items: [
+            'Không cần giải thích dài dòng: ai nghe "Sinh viên cầm bàn phím bem ChatGPT 26 chữ cái" cũng cười ngay.',
+            'Cực kỳ hợp sự kiện Offline Jam đông người: 2 người ngồi chung máy la hét, cứu hồn nhau cực vui.',
+            'Nội dung viết rất nhẹ: chỉ cần câu cà khịa mở màn, câu khịa khi thua & tên chiêu thức.',
+            'Dễ tiếp cận cả người chơi Việt lẫn quốc tế (không rào cản văn hóa/ngôn ngữ).'
+          ]
+        }
+      ],
+      dev: [
+        {
+          id: 'no1', title: 'No.1 · Neo-Thăng Long 2822', tag: 'Tech Art Shader & Diegetic UI', pill: 'c1',
+          items: [
+            'Khoe mạnh kỹ năng Godot 4: SubViewport 3D Pixel / Bayer Dither, Lighting, Dynamic Audio Bus (ù tai).',
+            'Hệ thống thú vị: thanh Đau vs. Mê Mộng tác động trực tiếp lên camera/input & HUD võng mạc nứt vỡ.',
+            'Boss Sát Thánh thiết kế dạng Puzzle-Combat 4 pha thay vì bắn bào máu truyền thống.',
+            'Rủi ro: nhiều state di chuyển khác nhau (chạy → ẩn nấp → leo bám → bò lê lết).'
+          ]
+        },
+        {
+          id: 'no2', title: 'No.2 · Ngưỡng Năm (Yên Đồi)', tag: 'Systems, State & Dialogue Tooling', pill: 'c2',
+          items: [
+            'Kiến trúc cực sạch & ít conflict Git: tách file .dialogue theo từng nhân vật + Schedule Resource (.tres).',
+            'Dùng Godot Dialogue Manager + Phantom Camera + GameState JSON Save/Load.',
+            'Tech Art làm Time-of-Day LUT Shader + Lag Vía Glitch Shader + ánh lửa Zippo động.',
+            'Rủi ro thấp về physics/combat, nhưng cần test kỹ nhánh Flag để không bị kẹt quest.'
+          ]
+        },
+        {
+          id: 'no3', title: 'No.3 · AI Boss Rush', tag: 'Game Feel, Pooling & Boss State Machine', pill: 'c3',
+          items: [
+            'Sân chơi đỉnh cao cho Dev Gameplay: 8-way aim, Jump Cut, Dash, Parry Hitstop 0.06s, Local Co-op 2P.',
+            '26 chữ cái ChatGPT thực chất build từ ~8 mẫu đạn data-driven (.tres) + BulletPool 500+ viên mượt 120 FPS.',
+            'Shader flex cực rõ: 1930s Line Boil, Mosaic Censor (Grok), Reverse Gravity (Gemini), Live Refactoring (Claude).',
+            'Rủi ro duy nhất: phải khóa xong cảm giác nhảy/bắn/hitbox ngay từ Giờ 06.'
+          ]
+        }
+      ]
+    };
+
+    const GOALS = {
+      jam: '<strong>👉 Đề xuất số 1: No.3 — AI Boss Rush (Phương án 60h: 100% Boss ChatGPT 26 chữ cái).</strong><br />Ít chữ nhất, tận dụng tối đa 4 Dev làm Game Feel & Co-op 2P, 3 Art tập trung dồn lực làm 1 Boss siêu bóng bẩy bằng kỹ thuật Cutout 12fps + Shader 1930s.',
+      viet: '<strong>👉 Đề xuất số 1: No.2 — Ngưỡng Năm: Chuyện Ở Thị Xã Yên Đồi.</strong><br />Đánh trúng tâm lý & văn hóa Tết Việt, 2.5D + Portrait 2D cực thân thiện với Team Art, cấu trúc nhiều tuyến nhân vật + 5 Ending cực dễ viral với streamer và cộng đồng Việt.',
+      art: '<strong>👉 Đề xuất số 1: No.1 — Neo-Thăng Long 2822 (Vườn Địa Đàng & Ghost Runner).</strong><br />Cốt truyện gốc đã hoàn thiện, mang đậm bản sắc Việt-Biopunk và Color Script đối lập cực mãn nhãn — lý tưởng để làm Vertical Slice 15–20 phút hoặc dự án Indie nghệ thuật dài hơi.'
+    };
+
+    const SLOTS = [
+      { id: 'dev1', name: 'Dev #1', role: 'Core Gameplay & Feel' },
+      { id: 'dev2', name: 'Dev #2', role: 'Arch, Core Kit & Tools' },
+      { id: 'dev3', name: 'Dev #3', role: 'Tech Art & Shaders' },
+      { id: 'dev4', name: 'Dev #4', role: 'Systems, UI & Audio' },
+      { id: 'art1', name: 'Art #1', role: 'Art Dir & Environment' },
+      { id: 'art2', name: 'Art #2', role: 'Hero Character & Anim' },
+      { id: 'art3', name: 'Art #3', role: 'Props, VFX, UI & Key Art' }
+    ];
+
+    let currentMode = 'jam';
+    let currentRole = 'art';
+    let visibleSeries = { no1: true, no2: true, no3: true };
+    let votes = JSON.parse(localStorage.getItem('numberous_votes_v1') || '{}');
+
+    function renderCards() {
+      const container = document.getElementById('conceptCards');
+      container.innerHTML = CONCEPTS.map(c => {
+        const isRec = (currentMode === 'jam' && c.id === 'no3') || (currentMode === 'full' && c.id === 'no2');
+        const recText = currentMode === 'jam' ? '★ Tối ưu nhất 60h Jam' : '★ Dễ viral & bền sức nhất';
+        const scopeLabel = currentMode === 'jam' ? '⏱️ Bản cắt Jam 60h:' : '🚀 Tầm nhìn Full Indie:';
+        const scopeVal = currentMode === 'jam' ? c.jamScope : c.fullScope;
+        const swatches = c.palette.map(p =>
+          `<div class="swatch" style="background:${p.hex}" title="${p.hex} — ${p.label}"
+                onmouseenter="showSwatch('${c.id}','${p.hex} · ${p.label}')"
+                onclick="showSwatch('${c.id}','${p.hex} · ${p.label}')"></div>`
+        ).join('');
+
+        return `
+          <article class="concept-card ${isRec ? 'recommended' : ''}">
+            <div class="card-banner ${c.bannerClass}">
+              <div class="badge-row">
+                <span class="pill ${c.pillClass}">${c.code}</span>
+                ${isRec ? `<span class="pill rec">${recText}</span>` : `<span style="font-size:12px;color:var(--muted);">${c.players}</span>`}
+              </div>
+              <div class="card-title">${c.title}</div>
+              <div class="card-subtitle">${c.subtitle}</div>
+            </div>
+
+            <div class="card-body">
+              <p class="pitch">${c.pitch}</p>
+
+              <div class="meta-grid">
+                <div class="meta-item">
+                  <div class="meta-k">Thể loại</div>
+                  <div class="meta-v">${c.genre}</div>
+                </div>
+                <div class="meta-item">
+                  <div class="meta-k">Số người chơi</div>
+                  <div class="meta-v">${c.players}</div>
+                </div>
+              </div>
+
+              <div class="ratio-wrap">
+                <div class="ratio-labels">
+                  <span>📖 Chữ/Thoại: <strong>${c.storyPct}%</strong></span>
+                  <span>🎮 Chơi/Hành động: <strong>${c.actionPct}%</strong></span>
+                </div>
+                <div class="ratio-bar">
+                  <div class="ratio-story" style="width:${c.storyPct}%"></div>
+                  <div class="ratio-action" style="width:${c.actionPct}%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="meta-k" style="margin-bottom:6px;">Bảng màu chủ đạo (Color Script)</div>
+                <div class="palette-row">${swatches}</div>
+                <div class="swatch-caption" id="sw-${c.id}">${c.palette[2].hex} · ${c.palette[2].label}</div>
+              </div>
+
+              <div class="pro-risk">
+                <div class="box-pro"><strong>✅ Điểm mạnh:</strong> ${c.pro}</div>
+                <div class="box-risk"><strong>⚠️ Rủi ro:</strong> ${c.risk}</div>
+              </div>
+
+              <div class="scope-chip">
+                <strong>${scopeLabel}</strong> ${scopeVal}
+              </div>
+            </div>
+
+            <div class="card-actions">
+              <button class="btn btn-primary" onclick="openModal('${c.id}')">🔍 Xem nhanh</button>
+              <a class="btn" href="${c.overviewUrl}">📄 OVERVIEW</a>
+              <a class="btn" href="${c.detailsUrl}">📁 Chi tiết</a>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function showSwatch(cid, text) {
+      const el = document.getElementById('sw-' + cid);
+      if (el) el.textContent = text;
+    }
+
+    function renderRadar() {
+      const svg = document.getElementById('radarSvg');
+      const cx = 210, cy = 180, R = 122;
+      const n = AXES.length;
+      const data = SCORES[currentMode];
+
+      const pt = (i, val) => {
+        const angle = -Math.PI / 2 + (i * 2 * Math.PI) / n;
+        const r = (val / 5) * R;
+        return [cx + r * Math.cos(angle), cy + r * Math.sin(angle)];
+      };
+
+      let html = '';
+      for (let ring = 1; ring <= 5; ring++) {
+        const pts = AXES.map((_, i) => pt(i, ring).join(',')).join(' ');
+        html += `<polygon points="${pts}" fill="none" stroke="${ring === 5 ? '#3a455e' : '#232a3b'}" stroke-width="1" />`;
+      }
+      AXES.forEach((ax, i) => {
+        const [x2, y2] = pt(i, 5);
+        const [lx, ly] = pt(i, 6.08);
+        const anchor = Math.abs(lx - cx) < 12 ? 'middle' : (lx > cx ? 'start' : 'end');
+        html += `<line x1="${cx}" y1="${cy}" x2="${x2}" y2="${y2}" stroke="#283145" stroke-width="1" />`;
+        html += `<text x="${lx}" y="${ly + 4}" text-anchor="${anchor}" fill="#cfd6e4" font-size="11.5" font-weight="700" font-family="Segoe UI, sans-serif">${ax.label}</text>`;
+      });
+
+      const seriesMeta = [
+        { id: 'no1', stroke: '#ef233c', fill: 'rgba(239,35,60,0.20)' },
+        { id: 'no2', stroke: '#f4a261', fill: 'rgba(244,162,97,0.20)' },
+        { id: 'no3', stroke: '#f6c453', fill: 'rgba(246,196,83,0.22)' }
+      ];
+
+      seriesMeta.forEach(s => {
+        if (!visibleSeries[s.id]) return;
+        const vals = data[s.id];
+        const pts = vals.map((v, i) => pt(i, v).join(',')).join(' ');
+        html += `<polygon points="${pts}" fill="${s.fill}" stroke="${s.stroke}" stroke-width="2.5" stroke-linejoin="round" />`;
+        vals.forEach((v, i) => {
+          const [px, py] = pt(i, v);
+          html += `<circle cx="${px}" cy="${py}" r="4" fill="${s.stroke}" stroke="#0c0e13" stroke-width="1.5"><title>${s.id.toUpperCase()} — ${AXES[i].label}: ${v}/5</title></circle>`;
+        });
+      });
+
+      svg.innerHTML = html;
+
+      const barsEl = document.getElementById('scoreBars');
+      barsEl.innerHTML = AXES.map((ax, i) => `
+        <div>
+          <div class="bar-group-title">
+            <span>${ax.label}</span>
+            <span class="hint">${ax.hint}</span>
+          </div>
+          <div class="mini-bars">
+            ${[
+              { code: 'No.1', val: data.no1[i], col: '#ef233c', show: visibleSeries.no1 },
+              { code: 'No.2', val: data.no2[i], col: '#f4a261', show: visibleSeries.no2 },
+              { code: 'No.3', val: data.no3[i], col: '#f6c453', show: visibleSeries.no3 }
+            ].map(r => `
+              <div class="mini-bar-row" style="opacity:${r.show ? 1 : 0.25}">
+                <span>${r.code}</span>
+                <div class="track"><div class="fill" style="width:${(r.val / 5) * 100}%;background:${r.col}"></div></div>
+                <span style="text-align:right;color:var(--text);font-weight:700;">${r.val.toFixed(1)}</span>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function toggleSeries(id) {
+      visibleSeries[id] = !visibleSeries[id];
+      if (!visibleSeries.no1 && !visibleSeries.no2 && !visibleSeries.no3) {
+        visibleSeries[id] = true;
+      }
+      document.querySelectorAll('#radarLegend .legend-pill').forEach(btn => {
+        btn.classList.toggle('dim', !visibleSeries[btn.dataset.c]);
+      });
+      renderRadar();
+    }
+
+    function setMode(mode) {
+      currentMode = mode;
+      document.getElementById('btnModeJam').classList.toggle('active', mode === 'jam');
+      document.getElementById('btnModeFull').classList.toggle('active', mode === 'full');
+      document.getElementById('modeCaption').innerHTML = mode === 'jam'
+        ? 'Đang chấm điểm theo tiêu chí <strong>60 giờ Offline Jam (24/01–26/01)</strong>.'
+        : 'Đang chấm điểm theo tiêu chí <strong>Dự án Indie / Demo dài hơi sau Jam</strong>.';
+      document.getElementById('recText').innerHTML = mode === 'jam'
+        ? '<strong>No.3 — AI Boss Rush</strong> dẫn đầu về tốc độ "vào là vui" (10 giây vào trận), cực cháy khi chơi Co-op 2 người tại chỗ và khớp 100% tuyên ngôn Anti-AI Slop.'
+        : 'Cả 3 đều rất mạnh ở bản Full Indie: <strong>No.2</strong> dễ viral dịp Tết tại Việt Nam, <strong>No.3</strong> dễ viral toàn cầu trên Steam/TikTok, còn <strong>No.1</strong> là ứng viên số 1 về chiều sâu nghệ thuật & Portfolio.';
+      renderCards();
+      renderRadar();
+    }
+
+    function setRole(role, btnEl) {
+      currentRole = role;
+      if (btnEl) {
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        btnEl.classList.add('active');
+      }
+      const el = document.getElementById('roleCards');
+      el.innerHTML = ROLE_DATA[role].map(r => `
+        <div class="role-card">
+          <h3>
+            <span>${r.title}</span>
+            <span class="pill ${r.pill}">${r.tag}</span>
+          </h3>
+          <ul class="role-list">
+            ${r.items.map(it => `<li>${it}</li>`).join('')}
+          </ul>
+        </div>
+      `).join('');
+    }
+
+    function pickGoal(key, btnEl) {
+      document.querySelectorAll('.goal-btn').forEach(b => b.classList.remove('active'));
+      btnEl.classList.add('active');
+      document.getElementById('goalResult').innerHTML = GOALS[key];
+    }
+
+    function renderVotes() {
+      const wrap = document.getElementById('voteSlots');
+      wrap.innerHTML = SLOTS.map(s => {
+        const picked = votes[s.id] || '';
+        return `
+          <div class="vote-row">
+            <div class="slot-name">${s.name}<small>${s.role}</small></div>
+            <div class="vote-choices">
+              <button class="vbtn v1 ${picked === 'no1' ? 'on' : ''}" onclick="castVote('${s.id}','no1')">No.1</button>
+              <button class="vbtn v2 ${picked === 'no2' ? 'on' : ''}" onclick="castVote('${s.id}','no2')">No.2</button>
+              <button class="vbtn v3 ${picked === 'no3' ? 'on' : ''}" onclick="castVote('${s.id}','no3')">No.3</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      const counts = { no1: 0, no2: 0, no3: 0 };
+      Object.values(votes).forEach(v => { if (counts[v] !== undefined) counts[v]++; });
+      document.getElementById('tNo1').textContent = counts.no1;
+      document.getElementById('tNo2').textContent = counts.no2;
+      document.getElementById('tNo3').textContent = counts.no3;
+    }
+
+    function castVote(slotId, choice) {
+      votes[slotId] = votes[slotId] === choice ? '' : choice;
+      localStorage.setItem('numberous_votes_v1', JSON.stringify(votes));
+      renderVotes();
+    }
+
+    function resetVotes() {
+      votes = {};
+      localStorage.removeItem('numberous_votes_v1');
+      renderVotes();
+    }
+
+    function openModal(id) {
+      const c = CONCEPTS.find(x => x.id === id);
+      if (!c) return;
+      document.getElementById('mKicker').textContent = `${c.code} · BẢN TÓM TẮT CHUẨN HÓA`;
+      document.getElementById('mTitle').textContent = `${c.title} — ${c.subtitle}`;
+      document.getElementById('mBody').innerHTML = `
+        <div class="modal-block">
+          <h4>1. Tóm tắt 1 phút</h4>
+          <p>${c.pitch}</p>
+        </div>
+        <div class="modal-block">
+          <h4>2. Người chơi làm gì trong game?</h4>
+          <p>${c.modal.loop}</p>
+        </div>
+        <div class="modal-block">
+          <h4>3. Nhân vật & Thực thể chính</h4>
+          <p>${c.modal.cast}</p>
+        </div>
+        <div class="modal-block">
+          <h4>4. Định hướng Mỹ thuật & Âm thanh (Cho Art)</h4>
+          <p>${c.modal.art}</p>
+        </div>
+        <div class="modal-block">
+          <h4>5. Quy mô Jam 60h vs. Full Indie</h4>
+          <p><strong>⏱️ Jam 60h:</strong> ${c.jamScope}</p>
+          <p style="margin-top:6px;"><strong>🚀 Full Indie:</strong> ${c.fullScope}</p>
+        </div>
+        <div class="modal-block">
+          <h4>6. Mở tài liệu trong repo</h4>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:6px;">
+            ${c.modal.files.map(f => `<a class="btn" href="${f.path}">${f.name}</a>`).join('')}
+          </div>
+        </div>
+      `;
+      document.getElementById('modalBackdrop').classList.add('open');
+    }
+
+    function closeModal() {
+      document.getElementById('modalBackdrop').classList.remove('open');
+    }
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') closeModal();
+    });
+
+    renderCards();
+    renderRadar();
+    setRole('art');
+    renderVotes();
+  </script>
+</body>
+</html>

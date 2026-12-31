@@ -1,7 +1,7 @@
 # [No.3] Phân Tích Sản Xuất Godot 4 & So Sánh Concept: *AI BOSS RUSH – THE ARTIFICIAL NIGHTMARE*
 
-> **Tác giả & Bản quyền:** Copyright © 2026–2027 **trieuwu** (`anhgo5k2@gmail.com`) — **All Rights Reserved** (xem [LICENSE](../../LICENSE)).  
-> **Đọc concept gốc (15 nguyên tắc bảo toàn):** [concept_no3.md](./concept_no3.md) • **Mạch liên kết & Bài học:** [narrative_and_themes_no3.md](./narrative_and_themes_no3.md) • **Boss Combat & Co-op Bible:** [boss_combat_bible_no3.md](./boss_combat_bible_no3.md)  
+> **Tác giả & Bản quyền:** Copyright © 2026–2027 **trieuwu** (`anhgo5k2@gmail.com`) — **All Rights Reserved** (xem [LICENSE](../../../LICENSE)).  
+> **Đọc concept gốc (15 nguyên tắc bảo toàn):** [OVERVIEW.md](../OVERVIEW.md) (Bản tóm tắt chuẩn) • [concept_bible.md](./concept_bible.md) • **Mạch liên kết & Bài học:** [narrative_themes.md](./narrative_themes.md) • **Boss Combat & Co-op Bible:** [boss_combat_bible.md](./boss_combat_bible.md)  
 > **Mục đích tài liệu:** Đánh giá khả năng sản xuất `no3` trên **Godot 4** cho **Team Numberous (4 Dev + 3 Art)**, lập phương án cắt lát thực chiến cho **Offline Game Jam 60h** vs. **Full Indie**, và đặt **`no1` vs `no2` vs `no3`** lên cùng một bàn cân quyết định.
 
 ---
@@ -21,7 +21,7 @@
 ## 2. Kiến Trúc Kỹ Thuật Godot 4 Cho `no3` (4 Dev + 3 Art Không Conflict)
 
 ### 2.1. Cách Đạt Chất *Cuphead 1930s* Mà Không Giết Chết 3 Artist
-Liên hệ trực tiếp [01_visual_styles_and_anti_ai_slop.md](../../docs/01_visual_styles_and_anti_ai_slop.md) và [03_godot4_tech_and_art_pipeline.md](../../docs/03_godot4_tech_and_art_pipeline.md):
+Liên hệ trực tiếp [01_visual_styles_and_anti_ai_slop.md](../../../docs/planning/01_visual_styles_and_anti_ai_slop.md) và [03_godot4_tech_and_art_pipeline.md](../../../docs/planning/03_godot4_tech_and_art_pipeline.md):
 - **Không vẽ frame-by-frame 24fps toàn bộ:** Dùng **Cutout / Bone2D Rigging (`Skeleton2D`)** trong Godot 4 (hoặc **3D Low-Poly Cel-Shaded** khóa camera Orthographic) kết hợp:
   1. **12fps Stepped Animation (`AnimationPlayer` snap keyframe):** Khóa animation ở `12fps` để tạo cảm giác phim hoạt hình cổ vẽ tay cực chân thực!
   2. **Hand-Drawn Boil Shader (`CanvasItem` / `CompositorEffect`):** Dịch nhẹ UV nét viền đen theo noise 8fps tạo hiệu ứng *"line boil"* đặc trưng hoạt hình 1930s + hạt phim cũ (Film Grain + Subtle Vignette + Chromatic Aberration nhẹ).
@@ -63,7 +63,7 @@ project/
 
 ## 3. Lộ Trình Scoping & Cut List Thực Chiến (Full Indie vs. Demo vs. Jam 60h)
 
-> **Quy tắc bất biến khi cắt scope:** Tuân thủ tuyệt đối **15 Nguyên tắc Bảo toàn Concept** ở [concept_no3.md](./concept_no3.md#9-các-nguyên-tắc-bảo-toàn-concept) — khi rút gọn cho Jam 60h, ta **chọn ít Boss hơn để làm trọn vẹn 100% bản sắc của Boss đó**, tuyệt đối **KHÔNG** gộp phase của Gemini hay cắt bỏ 26 chữ cái của ChatGPT để làm qua loa!
+> **Quy tắc bất biến khi cắt scope:** Tuân thủ tuyệt đối **15 Nguyên tắc Bảo toàn Concept** ở [concept_bible.md](./concept_bible.md#9-các-nguyên-tắc-bảo-toàn-concept) — khi rút gọn cho Jam 60h, ta **chọn ít Boss hơn để làm trọn vẹn 100% bản sắc của Boss đó**, tuyệt đối **KHÔNG** gộp phase của Gemini hay cắt bỏ 26 chữ cái của ChatGPT để làm qua loa!
 
 | Quy mô | Thời gian | Phạm vi triển khai khuyên dùng | Lý do & Điểm ăn tiền |
 | :--- | :---: | :--- | :--- |

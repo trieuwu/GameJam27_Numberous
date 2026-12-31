@@ -1,9 +1,9 @@
 # [No.3] BOSS COMBAT, ANIMATION & CO-OP DESIGN BIBLE
 ## *AI BOSS RUSH – THE ARTIFICIAL NIGHTMARE*
 
-> **Tác giả & Bản quyền:** Copyright © 2026–2027 **trieuwu** (`anhgo5k2@gmail.com`) — **All Rights Reserved** (xem [LICENSE](../../LICENSE)).  
-> **Tài liệu nền tảng (15 Nguyên tắc bất biến):** [concept_no3.md](./concept_no3.md) • **Mạch truyện khung & Bài học:** [narrative_and_themes_no3.md](./narrative_and_themes_no3.md) • **Phân tích sản xuất Godot 4 & Jam 60h:** [game_analysis.md](./game_analysis.md)  
-> **Lưu ý:** Toàn bộ mô tả mang tính châm biếm sáng tạo kiểu hoạt hình cổ điển (*Cuphead*), không nhằm đánh giá hay xếp hạng sản phẩm AI thực tế. Không có thoại dài dòng cắt mạch chơi — cốt truyện & bài học được gói gọn theo kiểu sách tranh mở màn + Death-Screen Quotes ở [narrative_and_themes_no3.md](./narrative_and_themes_no3.md)!
+> **Tác giả & Bản quyền:** Copyright © 2026–2027 **trieuwu** (`anhgo5k2@gmail.com`) — **All Rights Reserved** (xem [LICENSE](../../../LICENSE)).  
+> **Tài liệu nền tảng (15 Nguyên tắc bất biến):** [OVERVIEW.md](../OVERVIEW.md) (Bản tóm tắt chuẩn) • [concept_bible.md](./concept_bible.md) • **Mạch truyện khung & Bài học:** [narrative_themes.md](./narrative_themes.md) • **Phân tích sản xuất Godot 4 & Jam 60h:** [production_godot4.md](./production_godot4.md)  
+> **Lưu ý:** Toàn bộ mô tả mang tính châm biếm sáng tạo kiểu hoạt hình cổ điển (*Cuphead*), không nhằm đánh giá hay xếp hạng sản phẩm AI thực tế. Không có thoại dài dòng cắt mạch chơi — cốt truyện & bài học được gói gọn theo kiểu sách tranh mở màn + Death-Screen Quotes ở [narrative_themes.md](./narrative_themes.md)!
 
 ---
 
