@@ -1,0 +1,86 @@
+# ADAPTATION MAPPING — ĐỀ XUẤT CHUYỂN THỂ CHO DỰ ÁN `no2` (BƯỚC 4–5)
+
+> **Trạng thái:** `[PROPOSAL]` — **ĐANG CHỜ NGƯỜI DÙNG DUYỆT (Bước 5)**. Không có mục nào dưới đây được tự động coi là `[CANON]` cho tới khi người dùng xác nhận hoặc yêu cầu điều chỉnh.  
+> **Định hướng đã chốt (`[CANON]`):** **Hướng A (Tác phẩm độc lập 100%)** • Bối cảnh **thị xã ven đô trung du Việt Nam thời hiện đại** • Tỉ trọng **50/50 Mystery–Psychological & Action thần thoại** • Nguyên lý `no1`: **Mục đích tốt bị hiểu nhầm thành xấu & tha hóa giá trị → Tết nhạt / doomscroll → bi kịch thần thoại**.  
+> **Cơ sở tham chiếu:** [REFERENCE_TU_PHU_XET_GIA.md](./REFERENCE_TU_PHU_XET_GIA.md) • [REFERENCE_NO1_WORLD_GENESIS.md](./REFERENCE_NO1_WORLD_GENESIS.md) • [RESEARCH_VIETNAMESE_MYTHOLOGY.md](./RESEARCH_VIETNAMESE_MYTHOLOGY.md).
+
+---
+
+## 1. Bảng Đối Chiếu Bắt Buộc: *Tứ Phủ Xét Giả* ↔ Tác Phẩm Mới `no2` (Mục 5.3)
+
+| Thành phần | *Tứ Phủ Xét Giả* (`[SOURCE FACT]`) | Đề xuất cho Tác phẩm mới `no2` (`[PROPOSAL]` — Hướng A) |
+| :--- | :--- | :--- |
+| **1. Khởi nguyên thế giới** | Khi Thần Trụ Trời khai thiên lập địa, Nghê Thần (quái thú hung ác) sinh ra, bị Tam Tòa Thánh Mẫu đánh bại và chia thành 2 phần; về sau ký ức bị quên lãng, nảy sinh khái niệm Số Phận. | **Xoay trục sang nguyên lý `no1` + vũ trụ quan thời gian Tết:** Thuở lập trật tự 4 miền (*Trời – Đất – Nước – Rừng núi*), một **Nguyên Lý / Thực Thể Thủ Hộ Giao Mùa** được dựng nên với **mục đích tốt đẹp** — giữ gìn ranh giới cõi sống/cõi cũ, thu gom ký ức, lời hứa và vía lành của nhân gian mỗi dịp chuyển năm (Lễ Trừ Tịch) để con người không bị thời gian bào mòn. Nhưng qua thời gian, chính con người và một bộ phận thần linh **hiểu nhầm** việc "thu giữ/canh giữ" đó là sự giam cầm/tước đoạt, nên đã phản kháng và bẻ gãy nó thành hai cực mất cân bằng. |
+| **2. Thực thể khởi nguyên** | Nghê Thần bị phân tách thành **Tứ Linh** (bản chất Hỗn Loạn) và **Tứ Khuyển** (bản chất Ôn Hòa). | **Giữ cấu trúc phân tách nhị nguyên từ cùng một cội nguồn** (phản ánh tư duy lưỡng hợp Việt *Núi–Biển* & hình tượng *Con Nghê canh giữ hiền hòa bị tự tha hóa*), nhưng **bỏ hẳn tên & nhãn Thiện/Ác đơn giản của Rover Studio**. Hai mảnh vỡ của Cơ Chế Thủ Hộ gồm:<br>• **Cực Xói Mòn / Buông Lỏng** *(chức năng tương đương Hỗn Loạn)*: Làm rò rỉ sự lãng quên và trạng thái "rỗng vía", khiến thời khắc giao mùa mất sức nặng gắn kết (cộng hưởng với cảm giác Tết nhạt, vô cảm, trốn vào màn hình của thời hiện đại).<br>• **Cực Cưỡng Bức / Đông Cứng** *(đối trọng, KHÔNG phải "thiện lành tuyệt đối")*: Cố duy trì trật tự cổ xưa một cách máy móc, cực đoan — sẵn sàng khóa chặt hoặc thanh tẩy con người/linh hồn để cưỡng ép sự ổn định (kế thừa tính "hệ miễn dịch lạnh lùng" từ lũ Sát trong `no1`). |
+| **3. Lịch sử thần thoại** | Câu chuyện về Nghê Thần chìm vào quên lãng; con người chỉ còn khái niệm mơ hồ về Số Phận rồi vì tham vọng mà bị tha hóa. | **Lịch sử xếp tầng kiểu `no1` + Cơ chế Thần tích/Sắc phong của Việt Nam:**<br>1. *Thời Giao Ước:* Nghi lễ giao mùa và 4 miền vận hành hài hòa.<br>2. *Thời Hiểu Nhầm & Bẻ Gãy:* Sự kiện chia tách bị ghi chép sai lệch trong **sắc phong chính thống** (tô vẽ kẻ thủ hộ cũ thành "tai ương" để hợp thức hóa trật tự mới), còn sự thật chỉ sót lại rải rác trong **dị bản thần tích làng xã, câu văn chầu cũ hoặc ký ức truyền miệng**.<br>3. *Thời Đô Thị Hóa (Hiện đại):* Thị xã trung du hiện đại hóa nhanh; đình cổ lọt thỏm giữa phố xá đèn LED; Tết bị tha hóa thành áp lực hình thức/chán nản → "sức đề kháng ký ức" của vùng đất xuống thấp nhất lịch sử, kích hoạt chu kỳ biến cố năm nay. |
+| **4. Quy luật số phận** | Số Phận là khái niệm/lời nguyền gắn với hỗn loạn mà con người tham vọng tìm cách tiếp cận; đặt câu hỏi con người có thể chống lại số phận không. | **Chuyển hóa Số Phận thành "Mạch Niên / Sổ Chuyển Giao" (gắn với Đương Niên Hành Khiển & Hồn–Vía):**<br>• Mỗi đêm Giao thừa là kỳ khóa sổ công–tội, lời hứa chưa tròn và sợi dây nhân quả của một vùng đất.<br>• "Số phận" không tự áp đặt từ trên trời mà sinh ra từ **quán tính của sự buông xuôi và đứt gãy kết nối**: ai càng sống rỗng vía, phó mặc, trốn tránh thực tại thì càng dễ bị *Sổ Chuyển Giao* đóng khung hoặc bị các thế lực lợi dụng.<br>• **Giới hạn & cái giá (nguyên lý `no1`):** Không ai có thể sửa sổ hay dùng sức mạnh siêu nhiên miễn phí — mọi can thiệp đều phải trả giá bằng ký ức thật, vía sống, hoặc lời hứa mang trọng lượng thực sự. |
+| **5. Các thế lực** | 4 trục lực lượng: Tam Tòa Thánh Mẫu & **Tứ Phủ Xét Giả** (4 vị thần thanh lọc) ↔ Yêu ma/Hỗn loạn (*Thần Trùng*...) ↔ Sứ giả âm giới (*Hắc–Bạch Vô Thường*) ↔ Phe con người được ban sức mạnh (gắn danh tướng lịch sử như *Trần Quốc Tuấn, Yết Kiêu, Cao Mang*). | **Giữ cấu trúc 4 thế lực giao cắt nhưng xây mới 100% (không sao chép tên hay lạm dụng danh nhân lịch sử có thật):**<br>1. **Tứ Trực / Bốn Chấp Hành Viên Giao Mùa** *(chức năng tương đương Xét Giả)*: Không chia theo 4 nguyên tố mà theo **4 công đoạn xét xử – chuyển giao** (*Ghi chép – Đối chất – Phán định – Niêm phong*), gắn với 4 miền tự nhiên; tin mình đang làm điều đúng nhưng đã bị tha hóa thành giáo điều lạnh lùng.<br>2. **Phe Khe Nứt / Vong Ảnh Rỗng Vía** *(tương đương Hỗn Loạn/Yêu ma)*: Tập hợp những linh hồn bị bỏ quên, oan kết chưa được hóa giải qua nhiều mùa Tết và những kẻ muốn đập vỡ hoàn toàn kỳ khóa sổ.<br>3. **Người Đứng Ngưỡng / Kẻ Dẫn Đường** *(tương đương vai trò cầu nối của Bạch Vô Thường)*: Thực thể/cá nhân đứng giữa ranh giới sống–chết, hiểu cả hai mặt của sự thật, mở mắt cho nhân vật chính.<br>4. **Nhóm Con Người Giữ Mạch Ký Ức Địa Phương** *(tương đương phe con người có di sản)*: Các nhân vật hoàn toàn hư cấu (không biến danh nhân lịch sử thật thành siêu anh hùng) — kế thừa di sản tinh thần của truyền thống *Thành hoàng / Nhân thần hộ dân* (người giữ thần tích thật, dòng họ giữ nghề/đình cũ tại thị xã trung du). |
+| **6. Xung đột trung tâm** | Cuộc thanh lọc linh hồn sa đọa gắn với lời nguyền Số Phận, kéo Long vào giao tranh giữa thần linh, yêu ma và con người. | **Xung đột kép (Thần thoại ↔ Gia đình ngày Tết):** Kỳ Giao thừa năm nay trùng mốc **đáo hạn của vết nứt cổ đại** tại thị xã trung du. Phe Chấp Hành định dùng biện pháp cực đoan **tái niêm phong cả vùng đất** (xóa ký ức hỗn loạn/khóa cứng vận mệnh cư dân) để vá vết nứt; phe Khe Nứt thì lợi dụng chính những rạn nứt gia đình, sự cô đơn và lời hứa dang dở để xé toang ranh giới vào giờ Tý. Nhân vật chính không thể quay lưng bỏ lên thành phố vì **chính gia đình và người bạn thân nhất của cậu nằm ngay trong danh sách bị phán xét kỳ này**. |
+| **7. Các bước ngoặt** | 5 mốc cấu trúc đã xác minh:<br>(1) Bế tắc đời thường, tin số phận an bài.<br>(2) Gặp cô bé bí ẩn & Bạch Vô Thường.<br>(3) Người thầy thân thiết qua đời + cô bạn thân từ nhỏ bị bắt cóc.<br>(4) Đại chiến đa phe tại đường hầm bỏ hoang.<br>(5) Lột xác nội tâm, giành quyền tự quyết. | **Giữ trọn cả 5 bước ngoặt ở cấp độ chức năng tự sự, neo chặt vào lịch ngày Tết:**<br>• *Mốc 1 (26–27 Tết — Về quê, dọn nhà):* Nhân vật chính về quê với tâm thế chán nản, cảm thấy tương lai bị đóng khung, chỉ muốn trốn vào điện thoại; khi dọn nhà cũ cùng gia đình thì lộ ra manh mối đầu tiên về sự bất thường của thị xã.<br>• *Mốc 2 (28 Tết — Chợ Tết & Trang trí):* Gặp một **nhân vật bí ẩn mang dáng vẻ đời thường** *(chức năng cô bé bí ẩn)* và chạm mặt **Kẻ Dẫn Đường / Chấp Hành Viên** *(chức năng Bạch Vô Thường & Xét Giả)* ngay giữa không gian chợ Tết / đình cổ ven đồi.<br>• *Mốc 3 (29–30 Tết — Gói/nấu bánh chưng):* **Biến cố kép:** Một **bậc tiền bối/thầy cũ ở quê** (người giữ bản thần tích gốc & dạy cậu thuở nhỏ) đột ngột gặp nạn/qua đời đầy uẩn khúc; ngay đêm trông nồi bánh chưng hoặc sát Giao thừa, **người bạn thân từ nhỏ** bị kéo vào vùng ranh giới/bắt giữ như "vật đối chất" cho một bản án số phận.<br>• *Mốc 4 (Đêm Giao thừa – Mùng 2/3 — Cao trào):* **Trận đối đầu đa phe** tại một không gian giao thoa đặc trưng của thị xã trung du hiện đại *(vd: đường hầm thoát nước/hầm chui dự án bỏ dở đâm xuyên chân đồi đình cổ, nối khu phố mới với khu đền cũ)* — nơi phe Chấp Hành, phe Khe Nứt và phe Con Người va chạm trực diện.<br>• *Mốc 5 (Mùng 3–Mùng 5 — Chúc Tết, gặp bạn & Kết thúc):* Lật mở sự thật về "mục đích tốt bị hiểu nhầm", dùng lựa chọn thật & lời hứa đầu năm để phá thế bế tắc và tự định đoạt con đường mình đi. |
+| **8. Hành trình nhân vật chính** | **Hồ Ngọc Long:** Nam sinh cấp 3 bị bắt nạt, khép kín, bi quan về số phận → trưởng thành thành người dám đứng lên vì lẽ phải và quyền tự quyết. | **Nhân vật chính mới (Sinh viên đại học về quê ăn Tết):** Không dùng mô típ bạo lực học đường cấp 3 mà chuyển sang **khủng hoảng rất thật của sinh viên Việt hiện đại** — áp lực ra trường, mông lung nghề nghiệp, cảm giác đời mình đã bị "vẽ sẵn" theo kỳ vọng người lớn, ngại tiếp xúc họ hàng, chán Tết và cắm mặt vào doomscroll/game để quên lo âu. Không có siêu năng lực sẵn; trưởng thành nhờ dám bước ra khỏi vỏ bọc vô cảm, gắn kết lại với gia đình/bạn bè và chịu trách nhiệm với lựa chọn của chính mình. |
+| **9. Chủ đề** | Định mệnh vs. Ý chí tự do; Công lý & sự phán xét; Thiện – ác không tuyệt đối; Thần quyền vs. Con người. | **Kế thừa trọn bộ câu hỏi về Số Phận & Phán Xét**, đồng thời mở rộng 2 chiều sâu riêng của `no2`:<br>• **Điều tốt đẹp khi bị hiểu nhầm và cứng hóa sẽ trở thành xiềng xích** (từ trật tự thần thoại đến chính những kỳ vọng/phong tục gia đình ngày Tết).<br>• **Tết không tự nhiên "nhạt" — nó nhạt khi con người ngừng thật sự nhìn thấy nhau**; chống lại số phận bắt đầu từ việc phá vỡ sự tê liệt đời thường và giữ trọn một lời hứa có thật. |
+| **10. Cách kết thúc** | Mở rộng theo mô hình truyện tranh dài kỳ nhiều tập. | **Cấu trúc "Trọn 1 Mùa Tết — Mở Cả Vũ Trụ":** Khép lại trọn vẹn bi kịch của thị xã ven đô, giải cứu/hóa giải được nút thắt của người bạn thân và mối quan hệ gia đình, nhân vật chính lên xe trở lại thành phố học tiếp sau Tết với lời hứa đầu năm thật sự có trọng lượng. Đồng thời để ngỏ tầng bí ẩn lớn hơn ở cấp quốc gia/4 miền để có thể phát triển thành series dài kỳ (hoặc phần tiếp theo nếu làm game). |
+
+---
+
+## 2. Phân Loại Rõ 4 Nhóm Chuyển Thể (Yêu Cầu Mục 5.4 — Bước 4)
+
+### A. Giữ lại ở cấp độ cấu trúc (Structural Core Retained)
+- Trục chủ đề: **Số phận vs. Quyền tự quyết**, câu hỏi *"Ai có quyền phán xét một linh hồn? Thần linh có thể sai không?"*.
+- Cấu trúc khởi nguyên: **Một thực thể/nguyên lý cổ đại duy nhất bị phân tách thành 2 cực đối lập** → bị lịch sử lãng quên → dẫn tới sự tha hóa ở hiện đại.
+- Cấu trúc lực lượng: **4 phe giao cắt** (Phe phán xét/trật tự 4 vị ↔ Phe hỗn loạn/vong ảnh ↔ Kẻ đứng giữa ranh giới ↔ Phe con người mang di sản bảo vệ cộng đồng).
+- Đường cong 5 bước ngoặt của nhân vật chính (từ thụ động buông xuôi → gặp nhân vật bí ẩn & sứ giả ranh giới → cú sốc mất người thầy/tiền bối + bạn thân bị bắt → cao trào đa phe tại không gian ngầm/ranh giới → lột xác tự quyết).
+
+### B. Chuyển hóa chức năng (Transformed)
+- **Học sinh cấp 3 bị bắt nạt** → **Sinh viên đại học về quê ăn Tết** đang kiệt sức, mông lung, thấy cuộc đời bị "đóng khung" và trốn vào doomscroll/game.
+- **Thế giới học đường chung chung** → **Thị xã ven đô trung du Việt Nam hiện đại** trong đúng **kỳ nghỉ Tết Nguyên Đán** (từ ~26 Tết đến Mùng 5/6).
+- **Khái niệm "Số phận" trừu tượng** → **Kỳ khóa sổ & bàn giao năm mới** (cảm hứng từ *Lễ Trừ Tịch / Đương Niên Hành Khiển*) gắn với *Hồn–Vía*, ký ức và lời hứa đầu năm.
+- **Lực lượng 4 vị thanh lọc** → Chuyển từ 4 chiến binh nguyên tố sang **4 chức năng xét xử–giám sát** bị tha hóa bởi tính giáo điều máy móc (ảnh hưởng nguyên lý "hệ miễn dịch lạnh lùng" của `no1`).
+- **Đường hầm đi bộ bỏ hoang** → **Không gian giao thoa đặc trưng của thị xã trung du** (công trình hiện đại đâm cắt vào mạch đất/chân đồi di tích cổ).
+
+### C. Thay thế hoàn toàn (Replaced — Bảo đảm Độc Lập IP Hướng A)
+- **Thay thế toàn bộ tên riêng & IP độc quyền của Rover Studio:** Bỏ tên *Tứ Phủ Xét Giả*, bỏ tên *Hồ Ngọc Long*, bỏ công thức *"Nghê Thần hung ác bị Tam Tòa Thánh Mẫu chẻ thành Tứ Linh hỗn loạn & Tứ Khuyển ôn hòa"*, không sử dụng trực tiếp hình tượng *Bạch Vô Thường* hay danh nhân lịch sử *Trần Quốc Tuấn / Yết Kiêu / Cao Mang* như dàn nhân vật battle shonen.
+- **Thay thế sắc thái đen-trắng giữa 2 nửa phân tách:** Bỏ nhãn "Hỗn Loạn = Xấu / Ôn Hòa = Tốt"; thay bằng **hai mặt tha hóa của cùng một mục đích bảo hộ tốt đẹp bị hiểu nhầm**.
+
+### D. Hoàn toàn mới trong `no2` (Brand-New Additions)
+- **Trục `no1` kết hợp đời sống hiện đại:** Hiện tượng **Tết nhạt, người dân đờ đẫn, cắm mặt doomscroll / chơi game** như triệu chứng xã hội cộng hưởng với sự xói mòn ranh giới siêu nhiên (tinh thần *Psychedelis* chuyển hóa sang đời thường Việt Nam).
+- **Tích hợp 11 hoạt động Tết bắt buộc** làm xương sống nhịp truyện (xem Mục 3 bên dưới).
+- **Chiều sâu Mystery từ Thần tích – Sắc phong – Gia phả làng xã:** Lần theo hai bản thần tích mâu thuẫn, câu đối cũ trong nhà và lời kể rời rạc của người lớn tuổi khi đi chúc Tết họ hàng.
+- **Tuyệt đối không "siêu nhiên hóa mọi phong tục":** Có những cảnh gia đình dọn nhà, ăn cơm tất niên, cãi nhau nhỏ nhặt hay đi cà phê với bạn hoàn toàn đời thường để giữ trọng lượng cảm xúc thật.
+
+---
+
+## 3. Kiểm Tra Sơ Bộ: Gắn 11 Hoạt Động Tết Bắt Buộc Vào 5 Bước Ngoặt (`[PROPOSAL]`)
+
+| Nhóm ngày Tết | Hoạt động Tết bắt buộc được kích hoạt | Cách đan xen Đời thường ↔ Siêu nhiên (sơ bộ) |
+| :--- | :--- | :--- |
+| **26–27 Tết** | **(1) Về quê ăn Tết**, **(2) Dọn dẹp nhà cửa**, **(6) Giúp gia đình** | Bắt xe khách về thị xã trung du giữa cảnh ai cũng dán mắt vào điện thoại; lúc dọn ban thờ/kho cũ phụ bố mẹ thì phát hiện một kỷ vật/bản chép gia phả hoặc sắc phong cũ lệch với lời kể địa phương. *(Dọn nhà vẫn có những đoạn rất đời: mệt, cãi nhau chuyện vứt đồ cũ).* |
+| **28 Tết** | **(3) Trang trí nhà cửa**, **(4) Đi chợ Tết** | Ra chợ hoa/chợ Tết thị xã mua đào, quất, lá dong giúp gia đình → chứng kiến hiện tượng "rỗng vía" kỳ lạ giữa đám đông đang cắm mặt vào màn hình và chạm trán **nhân vật bí ẩn** cùng **kẻ dẫn đường**. |
+| **29–30 Tết** | **(5) Gói & nấu bánh chưng**, **(7) Ăn cơm tất niên bên gia đình** | Cả nhà quây quần gói bánh chưng, ăn bữa cơm cuối năm ấm áp (chạm tới nỗi niềm thật giữa nhân vật chính và bố mẹ). Đúng đêm thức trông nồi bánh chưng và giờ cúng Giao thừa, **biến cố kép** (tiền bối gặp nạn + bạn thân bị kéo vào ranh giới) ập đến, phá vỡ sự bình yên. |
+| **Mùng 1–Mùng 2** | **(8) Chúc Tết họ hàng**, **(9) Gặp gỡ trò chuyện đầu năm**, **(10) Gặp gỡ bạn bè** | Đi chúc Tết nhà họ hàng (vừa chịu những câu hỏi đời thường rất "Tết" về học hành/tương lai, vừa vô tình nghe được mảnh ký ức bị giấu của thế hệ trước về ngôi đình cổ & chuyện xưa); tụ họp nhóm bạn cấp 3 để lần ra manh mối giải cứu người bạn thân bị giữ. |
+| **Mùng 3–Mùng 5** | **(10) Đồng hành cùng bạn bè**, **(7) Ăn Tết trọn vẹn bên gia đình**, **(11) Lời hứa đầu năm** | Cao trào đa phe tại vùng ranh giới thị xã → hóa giải sự hiểu nhầm gốc; sau biến cố, nhân vật chính có buổi ăn Tết thật sự trọn vẹn không còn trốn vào màn hình và lập **lời hứa đầu năm** cụ thể với gia đình/bạn bè trước khi quay lại thành phố. |
+
+---
+
+## 4. Kiểm Tra Độ Sạch Bản Quyền (IP Cleanliness Check — Hướng A)
+
+| Hạng mục | *Tứ Phủ Xét Giả* (Rover Studio) | `no2` (Độc lập 100%) | Kết luận |
+| :--- | :--- | :--- | :---: |
+| Tên tác phẩm & Tổ chức | *Tứ Phủ Xét Giả* | Tên riêng hoàn toàn mới (chốt ở Phase 2–3) | ✅ Sạch |
+| Truyền thuyết khởi nguyên | Nghê Thần hung ác bị Tam Tòa chẻ thành Tứ Linh (Hỗn Loạn) & Tứ Khuyển (Ôn Hòa) | Nguyên lý Thủ Hộ Giao Mùa tốt đẹp bị hiểu nhầm & bẻ gãy thành 2 cực tha hóa (*Xói Mòn* vs. *Cưỡng Bức*) | ✅ Sạch |
+| Nhân vật chính | Hồ Ngọc Long (học sinh cấp 3 bị bắt nạt) | Sinh viên đại học về quê ăn Tết, khủng hoảng tuổi trưởng thành & sự tê liệt hiện đại | ✅ Sạch |
+| Bối cảnh chính | Học đường & đô thị chung | Thị xã ven đô trung du hiện đại trong 10 ngày Tết Nguyên Đán | ✅ Sạch |
+| Cơ chế Số Phận | Lời nguyền Số Phận gắn hỗn loạn | Sổ Chuyển Giao / Mạch Niên (cảm hứng Lễ Trừ Tịch & Hồn–Vía) + quán tính vô cảm | ✅ Sạch |
+| Phe con người | Gắn danh nhân lịch sử thật (Trần Quốc Tuấn, Yết Kiêu...) | Nhân vật hư cấu giữ ký ức/thần tích địa phương (tôn trọng sử thật, không biến danh nhân thành siêu nhân) | ✅ Sạch |
+
+---
+
+## 5. Điểm Cần Người Dùng Duyệt (Bước 5) Trước Khi Sang Phase 2
+
+Mình tạm dừng đúng theo **Bước 5** để bạn duyệt hướng chuyển thể trong tài liệu này trước khi mình thiết kế **2–3 phương án World Genesis chi tiết (Phase 2)**:
+1. **Bạn có đồng ý với 10 dòng chuyển thể ở Bảng Mục 1 không?** Có dòng nào bạn muốn kéo **gần hơn** hoặc **xa hơn** với *Tứ Phủ Xét Giả* không?
+2. **Về hình tượng biểu trưng ở khởi nguyên (để làm tiền đề cho Phase 2):** Bạn thích hướng nào hơn trong 2 sắc thái sau (hoặc để mình đề xuất cả 3 phương án khác nhau trong Phase 2 cho bạn chọn)?
+   - *Sắc thái 1:* Bám đậm **biểu tượng Con Nghê thuần Việt** (linh vật canh giữ hiền hòa bị hiểu nhầm thành quái thú & bị thay thế/phân tách).
+   - *Sắc thái 2:* Bám đậm **vũ trụ quan Thời gian Tết (Lễ Trừ Tịch / Giao Thừa)** + **Tứ Miền (Trời–Đất–Nước–Rừng)** và cơ chế bàn giao sổ sách năm cũ – năm mới.
+   - *Sắc thái 3:* **Kết hợp cả hai** (một Khế Ước Giao Mùa gồm 4 miền + thực thể Thủ Môn mang âm hưởng Nghê Việt bị hiểu nhầm và chia tách).
+3. **Bạn có muốn giữ cái kết theo kiểu "Trọn 1 Mùa Tết — Mở Cả Vũ Trụ"** (vừa đủ trọn vẹn để đứng độc lập / chuyển thể game, vừa mở được phần 2) như đề xuất ở dòng 10 không?
