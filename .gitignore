@@ -1,0 +1,205 @@
+# ==============================================================================
+# GameJam27_Numberous — .gitignore
+# ==============================================================================
+# Quy tắc bảo mật & vệ sinh repo:
+# 1. TUYỆT ĐỐI ignore toàn bộ file/folder AI (context, setting, subagents, prompts).
+# 2. TUYỆT ĐỐI ignore toàn bộ file private, secrets, credentials, local overrides.
+# 3. Godot 4: IGNORE `.godot/` nhưng GIỮ LẠI `*.uid` và `*.import` (không ignore!).
+# 4. Art Pipeline: IGNORE file nguồn nặng (`.blend`, `.psd`, ...) — chỉ commit `.glb` / texture đã export.
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 1. AI Context, AI Settings, AI Agents & LLM Tooling (KHÔNG BAO GIỜ COMMIT)
+# ------------------------------------------------------------------------------
+.agent/
+.agents/
+_agent/
+_agents/
+.antigravity/
+.gemini/
+.claude/
+.cursor/
+.windsurf/
+.copilot/
+.roo/
+.kilocode/
+.trae/
+.continue/
+.aider*
+
+# AI Context / Rules / Prompts Markdown
+ANTIGRAVITY.md
+AGENTS.md
+GEMINI.md
+CLAUDE.md
+COPILOT.md
+CODEX.md
+AI_CONTEXT.md
+AI_RULES.md
+PROMPT.md
+PROMPTS.md
+*.prompt.md
+.cursorrules
+.cursorignore
+.windsurfrules
+.clinerules
+.github/copilot-instructions.md
+
+# AI Settings, Hooks, MCP & Scratch
+setting.json
+settings.local.json
+mcp_config.json
+hooks.json
+ai_notes/
+ai_scratch/
+scratch/
+
+# ------------------------------------------------------------------------------
+# 2. Private Files, Secrets & Credentials (KHÔNG BAO GIỜ COMMIT)
+# ------------------------------------------------------------------------------
+private/
+_private/
+local/
+_local/
+personal/
+notes_private/
+secrets/
+.secrets/
+
+*.private
+*.private.*
+*.secret
+*.secret.*
+*.local
+*.local.*
+
+# Environment & Keys
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+credentials.json
+credentials.*.json
+*_credentials.json
+*_token.json
+auth.json
+
+# ------------------------------------------------------------------------------
+# 3. Godot 4 Engine
+# ------------------------------------------------------------------------------
+# LƯU Ý: KHÔNG ignore `*.uid` và `*.import` — Godot 4 yêu cầu commit kèm asset!
+.godot/
+.import/
+*.translation
+override.cfg
+
+# Export presets có thể chứa keystore/password/đường dẫn máy cá nhân
+export_presets.cfg
+
+# Build / Export outputs
+builds/
+exports/
+export/
+dist/
+*.exe
+*.pck
+*.dmg
+*.app/
+*.apk
+*.aab
+*.wasm
+
+# Godot C# / Mono (dự phòng nếu dùng sau này)
+.mono/
+data_*/
+mono_crash.*.json
+
+# Captures tạm / video raw nặng (chỉ pick ảnh chọn lọc đưa vào docs/showcase/ khi cần)
+captures/tmp/
+captures/*.mp4
+captures/*.mkv
+captures/*.avi
+captures/*.mov
+
+# ------------------------------------------------------------------------------
+# 4. Raw Art & Audio Project Files (Chỉ commit file export sạch: .glb, .png, .ogg, .wav)
+# ------------------------------------------------------------------------------
+# Blender (giữ .blend ở Google Drive/NAS riêng của team Art, chỉ commit .glb)
+*.blend
+*.blend1
+*.blend2
+*.blend@
+
+# 2D / Texture / Audio DAW raw projects
+*.psd
+*.psb
+*.spp
+*.sbs
+*.sbsar
+*.kra~
+*.aseprite~
+*.clip
+*.ai
+*.flp
+*.als
+*.rpp-bak
+*.reapeaks
+
+# ------------------------------------------------------------------------------
+# 5. Office Temp, OS & IDE Junk
+# ------------------------------------------------------------------------------
+# Microsoft Office / LibreOffice lock & temp files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+.~lock.*#
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# IDEs & Editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+*.swp
+*.swo
+*.swn
+
+# Logs, Temp & Archives
+*.log
+*.tmp
+*.temp
+*.bak
+*.cache
+*.orig
+*.rej
+*.zip
+*.7z
+*.rar
+*.tar.gz
