@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Game Jam 2027 — Kickoff</title>
+  <style>
+    :root {
+      --bg: #0e1015;
+      --card: #161a23;
+      --card-2: #1d2230;
+      --border: #2a3142;
+      --text: #f3efe6;
+      --muted: #98a2b6;
+      --accent: #ff5e3a;
+      --mint: #3ee6b0;
+      --gold: #f6c453;
+      --blue: #5fa8ff;
+      --font-sans: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+      --font-mono: "Cascadia Code", "JetBrains Mono", Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans);
+      overflow: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.022) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.022) 1px, transparent 1px);
+      background-size: 44px 44px;
+      pointer-events: none;
+    }
+
+    .deck { position: relative; width: 100vw; height: 100vh; z-index: 1; }
+
+    .slide {
+      position: absolute;
+      inset: 0;
+      padding: 56px 76px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateX(20px);
+      transition: opacity 0.22s ease, transform 0.22s ease;
+    }
+
+    .slide.active { opacity: 1; pointer-events: auto; transform: translateX(0); }
+
+    .header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: 32px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .kicker {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .tag {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+    }
+
+    h1 {
+      font-size: clamp(44px, 5.8vw, 72px);
+      line-height: 1.06;
+      letter-spacing: -0.025em;
+      font-weight: 800;
+    }
+
+    h2 {
+      font-size: clamp(28px, 3.2vw, 42px);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      font-weight: 800;
+    }
+
+    h3 {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .accent { color: var(--accent); }
+    .mint { color: var(--mint); }
+    .gold { color: var(--gold); }
+    .blue { color: var(--blue); }
+    .muted { color: var(--muted); }
+
+    .g2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+    .g3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+    .g4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .card.hl-accent { border-color: rgba(255, 94, 58, 0.5); }
+    .card.hl-mint { border-color: rgba(62, 230, 176, 0.45); }
+    .card.hl-gold { border-color: rgba(246, 196, 83, 0.45); }
+
+    .num {
+      font-family: var(--font-mono);
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1;
+    }
+
+    .sub {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      color: var(--gold);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    ul.list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 17px;
+      line-height: 1.4;
+      color: #e4e9f2;
+    }
+
+    ul.list li {
+      position: relative;
+      padding-left: 18px;
+    }
+
+    ul.list li::before {
+      content: "▸";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+    }
+
+    ul.list.mint-b li::before { color: var(--mint); }
+    ul.list.gold-b li::before { color: var(--gold); }
+
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
+    }
+
+    .pill {
+      font-family: var(--font-mono);
+      font-size: 14px;
+      padding: 8px 14px;
+      border-radius: 10px;
+      background: var(--card-2);
+      border: 1px solid var(--border);
+    }
+
+    .note {
+      margin-top: 22px;
+      padding: 14px 18px;
+      border-radius: 10px;
+      background: var(--card-2);
+      border-left: 3px solid var(--mint);
+      font-size: 16px;
+      color: #dbe3f0;
+    }
+
+    .note.gold-n { border-left-color: var(--gold); }
+
+    .code {
+      font-family: var(--font-mono);
+      font-size: 0.88em;
+      background: #242b3d;
+      color: var(--mint);
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+
+    .items {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-width: 960px;
+    }
+
+    .item {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 15px 20px;
+      border-radius: 12px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      font-size: 18px;
+    }
+
+    .badge-num {
+      font-family: var(--font-mono);
+      font-weight: 800;
+      font-size: 14px;
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: var(--accent);
+      color: var(--bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .progress {
+      position: fixed;
+      left: 0;
+      bottom: 0;
+      height: 2px;
+      opacity: 0.45;
+      background: linear-gradient(90deg, var(--accent), var(--gold), var(--mint));
+      transition: width 0.22s ease;
+      z-index: 11;
+    }
+
+    .hud {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 50px;
+      padding: 0 28px;
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(14, 16, 21, 0.92);
+      border-top: 1px solid var(--border);
+      z-index: 10;
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .hud.show { display: flex; }
+
+    .controls { display: flex; align-items: center; gap: 8px; }
+
+    .btn {
+      background: var(--card-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      cursor: pointer;
+    }
+
+    .btn:hover { border-color: var(--accent); color: var(--accent); }
+
+    .overview {
+      position: fixed;
+      inset: 0;
+      background: rgba(10, 12, 16, 0.96);
+      z-index: 50;
+      display: none;
+      flex-direction: column;
+      padding: 36px 48px;
+      overflow-y: auto;
+    }
+
+    .overview.open { display: flex; }
+
+    .overview-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 14px;
+      margin-top: 20px;
+    }
+
+    .thumb {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      cursor: pointer;
+    }
+
+    .thumb:hover, .thumb.current { border-color: var(--accent); }
+
+    @media (max-width: 1024px) {
+      .slide { padding: 32px 28px 72px; overflow-y: auto; justify-content: flex-start; }
+      .g3, .g4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+
+  <main class="deck">
+
+    <!-- 1. TITLE -->
+    <section class="slide active" data-title="Kickoff">
+      <div style="max-width: 960px;">
+        <div class="kicker">24/01 – 26/01 · OFFLINE</div>
+        <h1>
+          Game Jam 2027<br />
+          <span class="mint">Kickoff &amp; Plan</span>
+        </h1>
+
+        <div class="pills">
+          <div class="pill">7 người · 4 Dev / 3 Art</div>
+          <div class="pill">Godot 4</div>
+          <div class="pill">Prep → 21/01</div>
+          <div class="pill">Jam 24–26/01</div>
+          <div class="pill">Luật BTC: Có sản phẩm</div>
+        </div>
+
+        <p class="muted" style="margin-top: 26px; font-size: 16px;">
+          Các nội dung sau là gợi ý để anh em cùng bàn và chốt chung.
+        </p>
+      </div>
+    </section>
+
+    <!-- 2. GOALS -->
+    <section class="slide" data-title="Mục tiêu">
+      <div class="header">
+        <div>
+          <div class="kicker">01 · MỤC TIÊU</div>
+          <h2>Đích đến chung</h2>
+        </div>
+        <span class="tag">OPTIONS</span>
+      </div>
+
+      <div class="g3">
+        <div class="card hl-accent">
+          <div class="num">01</div>
+          <h3>Chất lượng &amp; Cá tính</h3>
+          <ul class="list">
+            <li>Có gu thẩm mỹ rõ ràng</li>
+            <li>Nhất quán Art · Tech · Audio</li>
+            <li>Chơi sướng, có dấu ấn riêng</li>
+          </ul>
+        </div>
+
+        <div class="card hl-mint">
+          <div class="num mint">02</div>
+          <h3>Chiều sâu sản phẩm</h3>
+          <ul class="list mint-b">
+            <li><strong>Story-Rich / Narrative</strong></li>
+            <li>Hoặc <strong>Systemic / Gameplay Depth</strong></li>
+            <li class="muted">Scope ngắn 5–10p: chỉ optional</li>
+          </ul>
+        </div>
+
+        <div class="card hl-gold">
+          <div class="num gold">03</div>
+          <h3>Đủ tầm CV Senior</h3>
+          <ul class="list gold-b">
+            <li>Dev: Kiến trúc + Tech Flex</li>
+            <li>Art: Art Dir + Look-Dev + Key Art</li>
+            <li>Đóng gói thành Case Study</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="note gold-n">
+        Luật BTC chỉ yêu cầu <strong>có sản phẩm</strong> → Chuẩn bị sẵn Core Kit, Shader &amp; Pipeline trước 21/01.
+      </div>
+    </section>
+
+    <!-- 3. TEAM ROLES -->
+    <section class="slide" data-title="Phân vai">
+      <div class="header">
+        <div>
+          <div class="kicker">02 · ĐỘI HÌNH 7 NGƯỜI</div>
+          <h2>Gợi ý chia vai theo module</h2>
+        </div>
+        <span class="tag">TEAM TỰ CHỌN</span>
+      </div>
+
+      <div class="g2">
+        <div class="card">
+          <h3>💻 4 Dev</h3>
+          <ul class="list">
+            <li><strong>Core Gameplay &amp; Feel</strong></li>
+            <li><strong>Architecture, Systems &amp; Tools</strong></li>
+            <li><strong>Tech Art / Shader / Lighting</strong> <span class="mint">(Cầu nối Art)</span></li>
+            <li><strong>Narrative / UI / AI / Audio</strong></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>🎨 3 Art</h3>
+          <ul class="list mint-b">
+            <li><strong>Art Direction, Environment &amp; Lighting</strong></li>
+            <li><strong>Character / Hero &amp; Animation</strong></li>
+            <li><strong>Props, VFX, UI &amp; Key Art</strong></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="note">
+        Vai kiêm nhiệm cần thống nhất: <strong>Writing / Narrative</strong> · <strong>Audio</strong> · <strong>Tie-breaker</strong> · <strong>Scope Keeper</strong>
+      </div>
+    </section>
+
+    <!-- 4. ART OPTIONS -->
+    <section class="slide" data-title="Hướng Art">
+      <div class="header">
+        <div>
+          <div class="kicker">03 · ART DIRECTION</div>
+          <h2>Các hướng thị giác trên Godot 4</h2>
+        </div>
+        <span class="tag">TEST TUẦN 1</span>
+      </div>
+
+      <div class="g4">
+        <div class="card hl-accent">
+          <div class="sub">Option A</div>
+          <h3>3D Low-Poly + Pixel Tex</h3>
+          <p class="muted" style="font-size:14.5px;">Megabonk · Ultrakill · Webfishing</p>
+          <p style="font-size:15px; margin-top:4px;">Nhanh, nhẹ, rõ hình khối.</p>
+        </div>
+
+        <div class="card hl-mint">
+          <div class="sub mint">Option B</div>
+          <h3>3D Pixel Art</h3>
+          <p class="muted" style="font-size:14.5px;">A Short Hike · Signalis · Crow Country</p>
+          <p style="font-size:15px; margin-top:4px;">SubViewport + Snap + Dither.</p>
+        </div>
+
+        <div class="card">
+          <div class="sub blue">Option C</div>
+          <h3>PSX / Lo-Fi Mood</h3>
+          <p class="muted" style="font-size:14.5px;">Mouthwashing · Buckshot · Dredge</p>
+          <p style="font-size:15px; margin-top:4px;">Ít asset, ánh sáng &amp; mood nặng.</p>
+        </div>
+
+        <div class="card hl-gold">
+          <div class="sub">Option D</div>
+          <h3>Cel-Shaded / Ink</h3>
+          <p class="muted" style="font-size:14.5px;">Sable · Tunic · 2.5D Diorama</p>
+          <p style="font-size:15px; margin-top:4px;">Color script + Outline shader.</p>
+        </div>
+      </div>
+
+      <div class="note">
+        Đề xuất: Dựng <strong>1 góc Diorama</strong> chạy thử 2 Shader Preset trong Godot Tuần 1 rồi cả team chốt.
+      </div>
+    </section>
+
+    <!-- 5. GAME IDEAS -->
+    <section class="slide" data-title="Hướng Game">
+      <div class="header">
+        <div>
+          <div class="kicker">04 · GAME DIRECTION</div>
+          <h2>Menu hướng Game Idea</h2>
+        </div>
+        <span class="tag">OPTIONAL</span>
+      </div>
+
+      <div class="g2">
+        <div class="card hl-mint">
+          <h3>📖 Các Archetype gợi ý</h3>
+          <ul class="list mint-b">
+            <li><strong>Story-Rich / Narrative Adventure</strong></li>
+            <li><strong>Single-Room / Tabletop Mystery</strong></li>
+            <li><strong>Kinetic 3D Arena</strong> <span class="muted">(kiểu Megabonk+)</span></li>
+            <li><strong>Exploration Diorama</strong></li>
+            <li><strong>Stencil / Lighting / Physics / Rhythm</strong></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>⚡ Khi BTC công bố Theme (24/01)</h3>
+          <ul class="list">
+            <li>Loại nhanh các ý tưởng quá đại trà</li>
+            <li>Đảo nghĩa Theme (Tâm lý · Cơ chế · Thế giới)</li>
+            <li>Ghép chặt Story ↔ Gameplay</li>
+            <li>Khóa Scope &amp; Asset Budget sớm</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. GODOT WORKFLOW -->
+    <section class="slide" data-title="Workflow Godot 4">
+      <div class="header">
+        <div>
+          <div class="kicker">05 · WORKFLOW GODOT 4</div>
+          <h2>Quy ước làm việc 7 người</h2>
+        </div>
+        <span class="tag">ZERO MERGE HELL</span>
+      </div>
+
+      <div class="g2">
+        <div class="card">
+          <h3>💻 Dev &amp; Git</h3>
+          <ul class="list">
+            <li>Lock đúng <strong>1 bản Godot 4</strong> chung</li>
+            <li>Chọn <strong>Forward+</strong> (PC) hoặc <strong>Compatibility</strong> (Web)</li>
+            <li>Tách scene nhỏ — cấm sửa chung <span class="code">main.tscn</span></li>
+            <li>Ignore <span class="code">.godot/</span> · Commit <span class="code">.uid</span> · Merge đều</li>
+          </ul>
+        </div>
+
+        <div class="card hl-mint">
+          <h3>🎨 Art → Engine</h3>
+          <ul class="list mint-b">
+            <li>Export <span class="code">.glb</span> (không commit <span class="code">.blend</span>)</li>
+            <li>Chuẩn 1m = 1u · Apply All Transforms</li>
+            <li>Magic Suffix: <span class="code">-col</span> · <span class="code">-convcol</span> · <span class="code">-loop</span></li>
+            <li>Dev luôn dùng <strong>New Inherited Scene</strong></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="note gold-n">
+        Core Kit tùy chọn: <span class="code">EventBus</span> · <span class="code">SceneFlow</span> · <span class="code">Audio</span> · <span class="code">Juice</span> · <span class="code">Dialogue Manager / Dialogic</span> · <span class="code">Phantom Camera</span>
+      </div>
+    </section>
+
+    <!-- 7. ROADMAP -->
+    <section class="slide" data-title="Lộ trình → 21/1">
+      <div class="header">
+        <div>
+          <div class="kicker">06 · LỘ TRÌNH CHUẨN BỊ</div>
+          <h2>Timeline 31/12 → 23/01</h2>
+        </div>
+        <span class="tag">LINH HOẠT</span>
+      </div>
+
+      <div class="g4">
+        <div class="card hl-accent">
+          <div class="sub">Tuần 1 · 31/12 – 05/01</div>
+          <h3>Setup &amp; Warm-up riêng</h3>
+          <ul class="list" style="font-size:15px;">
+            <li>Lock Godot &amp; Repo</li>
+            <li>Dev: Core Kit + Proto</li>
+            <li>Art: Look-Dev Diorama</li>
+            <li>Chốt Style (05/01)</li>
+          </ul>
+        </div>
+
+        <div class="card hl-mint">
+          <div class="sub mint">Tuần 2 · 06/01 – 12/01</div>
+          <h3>Mini-Jam 7 người</h3>
+          <ul class="list mint-b" style="font-size:15px;">
+            <li>Ghép full pipeline</li>
+            <li>Chạy Dry Run (10–11/01)</li>
+            <li>Ra Playable Demo</li>
+            <li>Post-mortem 1h</li>
+          </ul>
+        </div>
+
+        <div class="card hl-gold">
+          <div class="sub">Tuần 3 · 13/01 – 21/01</div>
+          <h3>Hoàn thiện &amp; Freeze</h3>
+          <ul class="list gold-b" style="font-size:15px;">
+            <li>Vá lỗi từ Dry Run</li>
+            <li>Lighting / Color Presets</li>
+            <li>SFX &amp; Tools sẵn sàng</li>
+            <li><strong>Freeze 20–21/01</strong></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="sub blue">Buffer · 22 – 23/01</div>
+          <h3>Nghỉ &amp; Pre-flight</h3>
+          <ul class="list" style="font-size:15px;">
+            <li>Ngừng đụng tech</li>
+            <li>Check máy &amp; đồ offline</li>
+            <li>Giữ sức cho 24/01</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. WARM-UPS -->
+    <section class="slide" data-title="Dự án Warm-up">
+      <div class="header">
+        <div>
+          <div class="kicker">07 · WARM-UP PROJECTS</div>
+          <h2>3 Bài tập nóng máy (Optional)</h2>
+        </div>
+        <span class="tag">QUEN TAY · CÓ DEMO</span>
+      </div>
+
+      <div class="g3">
+        <div class="card">
+          <div class="sub">Tuần 1 · 4 Dev</div>
+          <h3>Core Kit + Mini Proto</h3>
+          <ul class="list" style="font-size:15.5px;">
+            <li>Option Story: Dialogue + Camera + Inspect</li>
+            <li>Option Action: Greybox Physics + Juice</li>
+            <li>Test Git 4 nhánh &amp; Build 1-click</li>
+          </ul>
+        </div>
+
+        <div class="card hl-mint">
+          <div class="sub mint">Tuần 1 · 3 Art + Tech Art</div>
+          <h3>1-Corner Diorama</h3>
+          <ul class="list mint-b" style="font-size:15.5px;">
+            <li>1 góc cảnh chạy LIVE trong Godot</li>
+            <li>Test pipeline <span class="code">.glb</span> &amp; tốc độ làm asset</li>
+            <li>So sánh 2 Shader Preset</li>
+          </ul>
+        </div>
+
+        <div class="card hl-accent">
+          <div class="sub">Tuần 2 · Cả 7 người</div>
+          <h3>1-Day Mini-Jam</h3>
+          <ul class="list" style="font-size:15.5px;">
+            <li>8–12 tiếng chạy thử full quy trình</li>
+            <li>Ra 1 Vertical Slice chơi được</li>
+            <li>Họp Post-mortem gỡ mọi điểm nghẽn</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. 60H JAM & CV -->
+    <section class="slide" data-title="60h Jam & CV">
+      <div class="header">
+        <div>
+          <div class="kicker">08 · 24/01 – 26/01</div>
+          <h2>Khung 60 giờ Offline &amp; Tư liệu CV</h2>
+        </div>
+        <span class="tag">THAM CHIẾU</span>
+      </div>
+
+      <div class="g2">
+        <div class="card">
+          <h3>🔥 5 Mốc giờ (2.5 ngày)</h3>
+          <ul class="list">
+            <li><strong>0–6h:</strong> Idea · Scope · Greybox đầu tiên</li>
+            <li><strong>6–24h:</strong> Vertical Slice hoàn chỉnh (Ngày 1)</li>
+            <li><strong>24–42h:</strong> Triển khai nội dung · Feature Freeze</li>
+            <li><strong>42–56h:</strong> Playtest · Polish · Capture</li>
+            <li><strong>56–60h:</strong> Lock Build · Test máy sạch · Ship</li>
+          </ul>
+        </div>
+
+        <div class="card hl-gold">
+          <h3>🏆 Đóng gói CV Senior</h3>
+          <ul class="list gold-b">
+            <li>Lưu ảnh / clip tiến độ mỗi 6h (<span class="code">F9</span>)</li>
+            <li><strong>Dev:</strong> Video 60s · Architecture · Tech Breakdown</li>
+            <li><strong>Art:</strong> Key Art · In-engine Shots · Before/After Shader</li>
+            <li>Hậu Jam: 1–2 buổi hoàn thiện Case Study</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. DECISIONS TONIGHT -->
+    <section class="slide" data-title="Chốt tối nay">
+      <div class="header">
+        <div>
+          <div class="kicker">09 · THẢO LUẬN</div>
+          <h2>5 Điểm cần chốt tối nay</h2>
+        </div>
+        <span class="tag">LET'S DECIDE</span>
+      </div>
+
+      <div class="items">
+        <div class="item"><div class="badge-num">1</div><div><strong>Hướng game:</strong> Story-Rich · Gameplay/Systemic · hay Kết hợp?</div></div>
+        <div class="item"><div class="badge-num">2</div><div><strong>Phân vai 7 người:</strong> Dev #1–4 · Art #1–3 · Writing · Audio · Điều phối</div></div>
+        <div class="item"><div class="badge-num">3</div><div><strong>Godot 4 &amp; Target:</strong> Chốt 1 version + PC (Forward+) hay Web?</div></div>
+        <div class="item"><div class="badge-num">4</div><div><strong>Hướng Art:</strong> Chọn 1–2 style test Demo Tuần 1</div></div>
+        <div class="item"><div class="badge-num">5</div><div><strong>Lịch Warm-up:</strong> Review Tuần 1 (05/01) &amp; Mini-Jam Tuần 2 (10–11/01)</div></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="hud">
+    <div>GAME JAM 2027 · <span id="slideTitle">Kickoff</span></div>
+    <div class="controls">
+      <span>← → Space · [G] Grid · [F] Full</span>
+      <button class="btn" id="btnOverview">Grid</button>
+      <button class="btn" id="btnPrev">←</button>
+      <span id="counter" style="min-width:54px; text-align:center; color:var(--text); font-weight:700;">01 / 10</span>
+      <button class="btn" id="btnNext">→</button>
+      <button class="btn" id="btnFull">Full</button>
+    </div>
+  </footer>
+
+  <div class="overview" id="overview">
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+      <h2>Tổng quan Slides</h2>
+      <button class="btn" id="btnCloseOverview">ESC</button>
+    </div>
+    <div class="overview-grid" id="overviewGrid"></div>
+  </div>
+
+  <script>
+    const slides = Array.from(document.querySelectorAll('.slide'));
+    const counter = document.getElementById('counter');
+    const slideTitle = document.getElementById('slideTitle');
+    const progress = document.getElementById('progress');
+    const overview = document.getElementById('overview');
+    const overviewGrid = document.getElementById('overviewGrid');
+    let current = 0;
+
+    const pad = n => String(n).padStart(2, '0');
+
+    function renderOverview() {
+      overviewGrid.innerHTML = '';
+      slides.forEach((s, i) => {
+        const div = document.createElement('div');
+        div.className = 'thumb' + (i === current ? ' current' : '');
+        div.innerHTML = `<div style="font-family:var(--font-mono);font-size:12px;color:var(--accent);margin-bottom:6px;">SLIDE ${pad(i + 1)}</div><div style="font-weight:700;font-size:16px;">${s.dataset.title}</div>`;
+        div.onclick = () => { go(i); toggleOverview(false); };
+        overviewGrid.appendChild(div);
+      });
+    }
+
+    function go(idx) {
+      current = Math.max(0, Math.min(slides.length - 1, idx));
+      slides.forEach((s, i) => s.classList.toggle('active', i === current));
+      counter.textContent = `${pad(current + 1)} / ${pad(slides.length)}`;
+      slideTitle.textContent = slides[current].dataset.title || '';
+      progress.style.width = `${((current + 1) / slides.length) * 100}%`;
+      renderOverview();
+    }
+
+    function toggleOverview(force) {
+      overview.classList.toggle('open', typeof force === 'boolean' ? force : !overview.classList.contains('open'));
+    }
+
+    function toggleFullscreen() {
+      if (!document.fullscreenElement) document.documentElement.requestFullscreen?.();
+      else document.exitFullscreen?.();
+    }
+
+    document.getElementById('btnNext').onclick = () => go(current + 1);
+    document.getElementById('btnPrev').onclick = () => go(current - 1);
+    document.getElementById('btnOverview').onclick = () => toggleOverview();
+    document.getElementById('btnCloseOverview').onclick = () => toggleOverview(false);
+    document.getElementById('btnFull').onclick = toggleFullscreen;
+
+    window.addEventListener('keydown', e => {
+      if (e.key === 'Escape') return toggleOverview(false);
+      if (e.key === 'g' || e.key === 'G') return toggleOverview();
+      if (e.key === 'f' || e.key === 'F') return toggleFullscreen();
+      if (e.key === 'h' || e.key === 'H') return document.querySelector('.hud').classList.toggle('show');
+      if (overview.classList.contains('open')) return;
+      if (['ArrowRight', ' ', 'PageDown', 'Enter'].includes(e.key)) { e.preventDefault(); go(current + 1); }
+      else if (['ArrowLeft', 'PageUp', 'Backspace'].includes(e.key)) { e.preventDefault(); go(current - 1); }
+      else if (e.key === 'Home') go(0);
+      else if (e.key === 'End') go(slides.length - 1);
+    });
+
+    go(0);
+  </script>
+</body>
+</html>
