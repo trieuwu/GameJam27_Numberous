@@ -2,9 +2,9 @@
 - 
 
 ## Phạm vi thay đổi
-- [ ] `concept` — Thêm / chỉnh sửa cốt truyện, worldbuilding hoặc phân tích trong `concepts/`
-- [ ] `docs` — Cập nhật tài liệu nghiên cứu, định hướng Art / Tech / Master Plan trong `docs/`
-- [ ] `team` — Cập nhật đội hình, quyết định Kickoff hoặc cấu trúc repo
+- [ ] `concept` — Thêm / chỉnh sửa concept theo form chuẩn trong `concepts/`
+- [ ] `docs` — Cập nhật tài liệu `docs/planning/`, `docs/slides/` hoặc `docs/reports/`
+- [ ] `team` — Cập nhật `README.md`, `TEAM.md` hoặc cấu trúc repo
 
 ## Kiểm tra nhanh (Tùy chọn)
 - [ ] Đường dẫn tương đối giữa các file `.md` hoạt động bình thường

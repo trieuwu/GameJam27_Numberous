@@ -9,7 +9,7 @@ labels: documentation
 <!-- Cần nghiên cứu, bổ sung hoặc chỉnh sửa tài liệu nào? -->
 
 ## Thư mục / File liên quan
-- (vd: `docs/...`, `concepts/no2/...`)
+- (vd: `docs/planning/...`, `docs/slides/...`, `docs/reports/...`, `concepts/no2/...`)
 
 ## Ghi chú / Tham khảo
 - 
