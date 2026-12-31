@@ -68,9 +68,11 @@ Repository này được xây dựng theo tinh thần **Open Development** với
 
 Kho lưu trữ các phôi ý tưởng và phân tích chuyển thể game để team nghiên cứu trước giờ G hoặc phát triển thành dự án indie sau jam:
 
-| Concept | Tài liệu phân tích | Tóm tắt |
+| Concept | Tài liệu | Tóm tắt |
 | :--- | :--- | :--- |
-| **No.1** | [story_analysis.md](./concepts/no1/story_analysis.md) *(nguồn gốc: [game_Story_concept_no1.docx](./concepts/no1/game_Story_concept_no1.docx))* | ***Neo-Thăng Long 2822 — Vườn Địa Đàng & Ghost Runner***: Phân tích chuyển thể truyện ngắn Việt-Biopunk thành Narrative Adventure (cấu trúc 5 hồi, tuyến nhân vật Lyra & Ghosthost, 7 cơ chế sinh ra từ lore như *Thở – Đau vs. Ảo Giác Psychedelis*, Color Script 6 giai đoạn & 3 phương án scoping). |
+| **No.1** | [story_no1.md](./concepts/no1/story_no1.md) · [story_analysis.md](./concepts/no1/story_analysis.md) | ***Neo-Thăng Long 2822 — Vườn Địa Đàng & Ghost Runner***: Truyện ngắn Việt-Biopunk trọn vẹn + phân tích chuyển thể thành Narrative Adventure (5 hồi, Lyra & Ghosthost, 7 cơ chế sinh ra từ lore như *Đau vs. Psychedelis*, Color Script 6 giai đoạn & 3 phương án scoping). |
+| **No.2** | [concept_no2.md](./concepts/no2/concept_no2.md) · [dialogue_and_scenes_no2.md](./concepts/no2/dialogue_and_scenes_no2.md) · [demo_production_godot4.md](./concepts/no2/demo_production_godot4.md) | ***Ngưỡng Năm — Chuyện Ở Thị Xã Yên Đồi***: Game **2.5D đi ngang + Visual Novel / Life-Sim đa nhân vật** (cấu trúc *Summertime Saga* × chất thoại *Phở Anh Hai* trên nền tâm linh *Thủ Niên / Tứ Quan Hành Niên* — 6 địa điểm, 4 khung giờ, 8 nhân vật đan tuyến có Romance/Hài bựa ↔ Cú cua rợn gáy ban đêm, kèm 5 phân cảnh thoại mẫu & kế hoạch sản xuất Demo 28–30 Tết trên Godot 4). |
+| **No.3** | [concept_no3.md](./concepts/no3/concept_no3.md) · [boss_combat_bible_no3.md](./concepts/no3/boss_combat_bible_no3.md) · [narrative_and_themes_no3.md](./concepts/no3/narrative_and_themes_no3.md) · [game_analysis.md](./concepts/no3/game_analysis.md) | ***AI BOSS RUSH – THE ARTIFICIAL NIGHTMARE***: Game **Boss Rush 2D Co-op hoạt hình cổ điển kiểu *Cuphead*** châm biếm 6 hệ thống AI (ChatGPT, Claude, Gemini, DeepSeek, Grok & The Collective) — kèm Combat/Animation/Co-op Bible, mạch liên kết & Death-Screen Quotes, và phân tích cắt lát sản xuất Godot 4 + so sánh `no1` vs `no2` vs `no3`. |
 
 ---
 
@@ -108,17 +110,15 @@ Kho lưu trữ các phôi ý tưởng và phân tích chuyển thể game để 
 
 ```text
 GameJam27_Numberous/
-├── concepts/          # Kho phôi cốt truyện & phân tích chuyển thể (no1, no2, ...)
-├── docs/              # Bộ tài liệu nghiên cứu, pipeline Godot 4 & Kickoff Deck
-├── project/           # (Khởi tạo ở Tuần 1) Godot 4 Project & Jam Core Kit
-├── .github/           # Pull Request & Issue Templates
-├── CHANGELOG.md       # Nhật ký phiên bản & mốc tiến độ
+├── concepts/          # Kho phôi cốt truyện, World Bible & phân tích chuyển thể (no1, no2, no3, ...)
+├── docs/              # Bộ tài liệu nghiên cứu, định hướng Art/Tech Godot 4 & Kickoff Deck
+├── .github/           # Template PR & Issue gọn nhẹ cho kho tài liệu chung của team
 ├── CODE_OF_CONDUCT.md # Quy chuẩn ứng xử cộng đồng
-├── CONTRIBUTING.md    # Sổ tay Git workflow & quy tắc chống conflict Godot 4
-├── LICENSE            # Dual License (MIT Code / All Rights Reserved Assets)
+├── CONTRIBUTING.md    # Sổ tay tham khảo Git workflow & quy tắc Godot 4 cho giai đoạn code
+├── LICENSE            # Dual License (MIT Code / All Rights Reserved Story & Assets)
 ├── SECURITY.md        # Chính sách báo cáo bảo mật & bản quyền
 ├── TEAM.md            # Đội hình Team Numberous & nhật ký chốt Kickoff
-├── .editorconfig      # Chuẩn hóa định dạng code trên 7 máy
+├── .editorconfig      # Chuẩn hóa định dạng file trên 7 máy
 ├── .gitattributes     # Chuẩn LF & cấu hình Git LFS
 └── .gitignore         # Chặn .godot/, file nguồn nặng (.blend/.psd), build & file cục bộ
 ```

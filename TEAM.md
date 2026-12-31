@@ -47,6 +47,6 @@
 
 | Tài nguyên | Tác giả / Nguồn | Trạng thái công khai |
 | :--- | :--- | :--- |
-| `concepts/no1/game_Story_concept_no1.docx` & `story_analysis.md` (*Neo-Thăng Long 2822*) | **trieuwu** (`anhgo5k2@gmail.com`) | **All Rights Reserved** — Bản quyền tác giả gốc (xem [LICENSE](./LICENSE)) |
+| `concepts/no1/*` (*Neo-Thăng Long 2822*), `concepts/no2/*` (*Ngưỡng Năm*), `concepts/no3/*` (*AI Boss Rush*) | **trieuwu** (`anhgo5k2@gmail.com`) | **All Rights Reserved** — Bản quyền tác giả gốc (xem [LICENSE](./LICENSE)) |
 | `project/addons/*` | `[Cập nhật khi cài addon ở Tuần 1]` | Theo giấy phép gốc của từng addon |
 | `project/assets/fonts/*` | `[Cập nhật khi chốt Typography]` | Kiểm tra license thương mại/miễn phí trước khi dùng |

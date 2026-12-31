@@ -1,22 +1,14 @@
-## Mô tả thay đổi (Team Numberous — What & Why)
+## Mô tả cập nhật (What & Why)
 - 
 
-## Loại thay đổi
-- [ ] `feat` — Tính năng gameplay / hệ thống mới
-- [ ] `fix` — Sửa lỗi
-- [ ] `art` — Model `.glb`, texture, animation, UI art
-- [ ] `shader` — Shader, VFX, lighting, compositor
-- [ ] `scene` — Level / entity / UI scene
-- [ ] `audio` — SFX, nhạc nền, audio rig
-- [ ] `docs` / `chore` — Tài liệu / cấu hình repo
+## Phạm vi thay đổi
+- [ ] `concept` — Thêm / chỉnh sửa cốt truyện, worldbuilding hoặc phân tích trong `concepts/`
+- [ ] `docs` — Cập nhật tài liệu nghiên cứu, định hướng Art / Tech / Master Plan trong `docs/`
+- [ ] `team` — Cập nhật đội hình, quyết định Kickoff hoặc cấu trúc repo
 
-## Checklist trước khi Merge (Bắt buộc)
-- [ ] Đã `git fetch origin` và sync mới nhất với nhánh đích (`main` / `dev`).
-- [ ] Đã mở project trong **Godot 4** (đúng phiên bản khóa của team) và chạy thử **không có lỗi đỏ (Errors)**.
-- [ ] Không commit thư mục `.godot/`, `export_presets.cfg`, file `.blend`/`.psd`, hay file nhạy cảm/cá nhân.
-- [ ] Các asset/script/scene mới đã đi kèm đầy đủ file `.uid` / `.import`.
-- [ ] Không chỉnh sửa chồng chéo lên scene chính của người khác (đã tách sub-scene).
-- [ ] *(Nếu là Art `.glb`)* Đã `Apply All Transforms`, đúng tỉ lệ 1m, đúng hướng `+Y` Blender → `-Z` Godot, đúng suffix `-col` / `-loop`.
+## Kiểm tra nhanh (Tùy chọn)
+- [ ] Đường dẫn tương đối giữa các file `.md` hoạt động bình thường
+- [ ] Không đưa nhầm file tạm / file cá nhân không liên quan vào repo
 
-## Ảnh / Video minh họa (Nếu thay đổi Visual / Gameplay)
-<!-- Dán screenshot từ phím F9 hoặc clip ngắn nếu có -->
+## Ghi chú thảo luận cho Team
+<!-- Gắn link hoặc điểm cần cả team góp ý / vote -->

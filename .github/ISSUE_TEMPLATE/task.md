@@ -1,18 +1,15 @@
 ---
-name: Jam Task / Feature
-about: Tạo đầu việc rõ ràng cho Dev hoặc Art (có phạm vi & Definition of Done)
-title: "[TASK] "
-labels: task
+name: Research / Doc Task
+about: Đề xuất đầu việc nghiên cứu, cập nhật tài liệu chung hoặc tổng hợp dữ liệu cho team
+title: "[DOCS] "
+labels: documentation
 ---
 
-## Mục tiêu
-<!-- Cần làm gì và giải quyết vấn đề nào? -->
+## Nội dung cần làm
+<!-- Cần nghiên cứu, bổ sung hoặc chỉnh sửa tài liệu nào? -->
 
-## Phạm vi sở hữu file / scene (Chống Conflict)
-- **Người phụ trách:** (Dev # / Art #)
-- **Thư mục / Scene dự kiến chạm tới:** (vd: `scenes/entities/player/`, `assets/models/props/`)
+## Thư mục / File liên quan
+- (vd: `docs/...`, `concepts/no2/...`)
 
-## Definition of Done (Tiêu chí hoàn thành)
-- [ ] 
-- [ ] Chạy ổn định trên Godot 4 không lỗi đỏ
-- [ ] Đã merge sạch vào nhánh đích
+## Ghi chú / Tham khảo
+- 
