@@ -1,17 +1,55 @@
-# Licensing — Team Numberous (`GameJam27_Numberous`)
+# Licensing & Copyright Notice — Team Numberous (`GameJam27_Numberous`)
 
-Repository này áp dụng mô hình **Dual Licensing** (tách riêng Mã nguồn kỹ thuật và Tài sản sáng tạo gốc):
+Repository này áp dụng mô hình **Multi-Tier Licensing** để vừa chia sẻ minh bạch mã nguồn kỹ thuật, vừa **bảo vệ tuyệt đối bản quyền tác giả** cho truyện gốc, kịch bản, mỹ thuật và âm thanh.
 
 ---
 
-## 1. Source Code, Shaders, Tools & Technical Docs — MIT License
+## 1. Original Literary Works, Story & Narrative IP — ALL RIGHTS RESERVED
 
-Áp dụng cho toàn bộ mã nguồn GDScript, shader (`.gdshader`), editor tools, build scripts và tài liệu kỹ thuật/pipeline trong `project/` (trừ thư mục `project/assets/`) và `docs/`.
+Áp dụng cho toàn bộ truyện ngắn gốc, kịch bản, cốt truyện, nhân vật, thế giới quan, lore và tài liệu phân tích chuyển thể trong thư mục `concepts/` (bao gồm nhưng không giới hạn ở `concepts/no1/game_Story_concept_no1.docx` và `concepts/no1/story_analysis.md` — *Neo-Thăng Long 2822 — Vườn Địa Đàng & Ghost Runner*):
+
+```text
+Copyright (c) 2026–2027 trieuwu (anhgo5k2@gmail.com).
+All Rights Reserved.
+
+Mọi quyền sở hữu trí tuệ đối với tác phẩm gốc và nội dung cốt truyện trong thư mục `concepts/`
+đều được bảo lưu hoàn toàn bởi tác giả (trieuwu).
+
+Quyền được phép:
+- Xem và đọc trực tiếp trên repository này cho mục đích tham khảo cá nhân hoặc đánh giá hồ sơ (portfolio/recruiting).
+
+Hành vi NGHIÊM CẤM khi chưa có sự đồng ý rõ ràng bằng văn bản từ tác giả (anhgo5k2@gmail.com):
+1. Sao chép, nhân bản, trích xuất toàn bộ hoặc một phần tác phẩm để đăng tải lại ở nền tảng khác.
+2. Biên tập, dịch thuật, chuyển thể (game, truyện tranh, phim, video, audio...) hoặc tạo tác phẩm phái sinh.
+3. Sử dụng cho bất kỳ mục đích thương mại hoặc phi thương mại nào ngoài việc đọc trực tiếp tại đây.
+4. Thu thập dữ liệu (scraping/TDM) hoặc sử dụng làm dữ liệu huấn luyện / tinh chỉnh (training/fine-tuning)
+   cho bất kỳ mô hình AI / Machine Learning nào.
+```
+
+---
+
+## 2. Visual Art, 3D Models, Audio & Game Assets — ALL RIGHTS RESERVED
+
+Áp dụng cho toàn bộ mô hình 3D (`.glb`), texture, sprite, animation, key art, UI art, âm thanh, nhạc nền và foley trong `project/assets/`:
+
+```text
+Copyright (c) 2026–2027 Team Numberous & respective original authors.
+All Rights Reserved.
+
+Không được sao chép, phân phối lại, sử dụng thương mại, tạo tác phẩm phái sinh hoặc huấn luyện AI
+khi chưa có sự đồng ý bằng văn bản từ Team Numberous và tác giả tương ứng.
+```
+
+---
+
+## 3. Source Code, Shaders, Tools & Technical Docs — MIT License
+
+Áp dụng cho toàn bộ mã nguồn GDScript, shader (`.gdshader`), editor tools, build scripts và tài liệu kỹ thuật/pipeline trong `project/` (không bao gồm `project/assets/`) và `docs/`:
 
 ```text
 MIT License
 
-Copyright (c) 2026–2027 Team Numberous
+Copyright (c) 2026–2027 trieuwu & Team Numberous
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -34,24 +72,10 @@ SOFTWARE.
 
 ---
 
-## 2. Original Story, Narrative Concepts, Art & Audio Assets — All Rights Reserved
+## 4. Third-Party Addons & Fonts
 
-Áp dụng cho toàn bộ tài sản sáng tạo gốc thuộc về **Team Numberous** và các tác giả liên quan, bao gồm nhưng không giới hạn ở:
-- Toàn bộ kịch bản, truyện ngắn gốc, lore, thiết kế nhân vật và tài liệu phân tích trong `concepts/` (bao gồm `concepts/no1/` — *Neo-Thăng Long 2822*).
-- Toàn bộ mô hình 3D (`.glb`), texture, sprite, animation, key art, UI art, âm thanh, nhạc nền và foley trong `project/assets/`.
-
-```text
-Copyright (c) 2026–2027 Team Numberous & respective original authors.
-All Rights Reserved.
-
-Bạn có thể xem, tham khảo cho mục đích học tập hoặc đánh giá hồ sơ (portfolio/recruiting),
-nhưng KHÔNG được sao chép, phân phối lại, sử dụng thương mại hoặc khai thác phái sinh
-(bao gồm sử dụng để huấn luyện mô hình AI) nếu chưa có sự đồng ý bằng văn bản từ Team Numberous
-và tác giả gốc.
-```
+Mọi plugin Godot bên thứ ba trong `project/addons/` (nếu có) và font chữ trong `project/assets/fonts/` tuân theo giấy phép gốc đi kèm của tác giả tương ứng.
 
 ---
 
-## 3. Third-Party Addons & Fonts
-
-Mọi plugin Godot bên thứ ba trong `project/addons/` (nếu có) và font chữ trong `project/assets/fonts/` tuân theo giấy phép gốc đi kèm của tác giả tương ứng.
+**Liên hệ bản quyền / cấp phép sử dụng (Licensing Inquiries):** `anhgo5k2@gmail.com`

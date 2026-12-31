@@ -9,7 +9,7 @@ Nếu bạn phát hiện bất kỳ vấn đề nào sau đây trong repository 
 
 **Vui lòng KHÔNG mở Issue công khai.** Hãy liên hệ riêng với maintainer của repository qua:
 - **GitHub Security Advisories:** Sử dụng tính năng *Report a vulnerability* trong tab **Security** của repository (khi bật trên GitHub).
-- **Liên hệ trực tiếp:** `[Cập nhật email/kênh liên hệ công khai của Team Numberous offline]`
+- **Liên hệ trực tiếp:** **trieuwu** — `anhgo5k2@gmail.com`
 
 ## Cam Kết Phản Hồi
 

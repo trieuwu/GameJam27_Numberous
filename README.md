@@ -6,8 +6,8 @@
 
 [![Team](https://img.shields.io/badge/Team-Numberous_(7_Veterans)-ff5e3a?style=for-the-badge)](./TEAM.md)
 [![Engine](https://img.shields.io/badge/Engine-Godot_4-478cbf?style=for-the-badge&logo=godotengine&logoColor=white)](./docs/03_godot4_tech_and_art_pipeline.md)
-[![Craft](https://img.shields.io/badge/Philosophy-Anti--AI_Slop_%7C_Human_Craft-3ee6b0?style=for-the-badge)](./docs/01_visual_styles_and_anti_ai_slop.md)
-[![License](https://img.shields.io/badge/License-MIT_Code_%7C_ARR_Assets-f6c453?style=for-the-badge)](./LICENSE)
+[![Craft](https://img.shields.io/badge/Craft-100%25_Human--Crafted-3ee6b0?style=for-the-badge)](./docs/01_visual_styles_and_anti_ai_slop.md)
+[![License](https://img.shields.io/badge/License-MIT_Code_%7C_ARR_Story_%26_Assets-f6c453?style=for-the-badge)](./LICENSE)
 
 *Kho tài liệu nghiên cứu, kiến trúc kỹ thuật, pipeline mỹ thuật và mã nguồn phát triển mở của **Team Numberous** cho chiến dịch **Offline Game Jam 2027**.*
 
@@ -137,9 +137,10 @@ git lfs pull
 
 ## 8. Bản Quyền (License)
 
-Dự án áp dụng **Dual Licensing** (chi tiết xem [LICENSE](./LICENSE)):
-- **Mã nguồn, shader, tools & tài liệu kỹ thuật:** Phát hành theo **MIT License**.
-- **Cốt truyện gốc (`concepts/`), mỹ thuật 2D/3D, animation & âm thanh (`project/assets/`):** **All Rights Reserved** — thuộc quyền sở hữu của **Team Numberous** và các tác giả tương ứng.
+Dự án áp dụng **Multi-Tier Licensing** (chi tiết xem [LICENSE](./LICENSE)):
+- **Truyện ngắn gốc, kịch bản & phân tích cốt truyện (`concepts/`):** **All Rights Reserved** — Copyright © 2026–2027 **trieuwu** (`anhgo5k2@gmail.com`). Nghiêm cấm sao chép, chuyển thể, phân phối lại hoặc dùng để huấn luyện AI khi chưa có văn bản đồng ý.
+- **Mỹ thuật 2D/3D, animation & âm thanh (`project/assets/`):** **All Rights Reserved** — thuộc quyền sở hữu của **Team Numberous** và các tác giả tương ứng.
+- **Mã nguồn, shader, tools & tài liệu kỹ thuật (`project/` trừ `assets/`, `docs/`):** Phát hành theo **MIT License**.
 
 ---
 
