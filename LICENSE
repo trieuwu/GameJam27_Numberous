@@ -1,0 +1,57 @@
+# Licensing — Team Numberous (`GameJam27_Numberous`)
+
+Repository này áp dụng mô hình **Dual Licensing** (tách riêng Mã nguồn kỹ thuật và Tài sản sáng tạo gốc):
+
+---
+
+## 1. Source Code, Shaders, Tools & Technical Docs — MIT License
+
+Áp dụng cho toàn bộ mã nguồn GDScript, shader (`.gdshader`), editor tools, build scripts và tài liệu kỹ thuật/pipeline trong `project/` (trừ thư mục `project/assets/`) và `docs/`.
+
+```text
+MIT License
+
+Copyright (c) 2026–2027 Team Numberous
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+---
+
+## 2. Original Story, Narrative Concepts, Art & Audio Assets — All Rights Reserved
+
+Áp dụng cho toàn bộ tài sản sáng tạo gốc thuộc về **Team Numberous** và các tác giả liên quan, bao gồm nhưng không giới hạn ở:
+- Toàn bộ kịch bản, truyện ngắn gốc, lore, thiết kế nhân vật và tài liệu phân tích trong `concepts/` (bao gồm `concepts/no1/` — *Neo-Thăng Long 2822*).
+- Toàn bộ mô hình 3D (`.glb`), texture, sprite, animation, key art, UI art, âm thanh, nhạc nền và foley trong `project/assets/`.
+
+```text
+Copyright (c) 2026–2027 Team Numberous & respective original authors.
+All Rights Reserved.
+
+Bạn có thể xem, tham khảo cho mục đích học tập hoặc đánh giá hồ sơ (portfolio/recruiting),
+nhưng KHÔNG được sao chép, phân phối lại, sử dụng thương mại hoặc khai thác phái sinh
+(bao gồm sử dụng để huấn luyện mô hình AI) nếu chưa có sự đồng ý bằng văn bản từ Team Numberous
+và tác giả gốc.
+```
+
+---
+
+## 3. Third-Party Addons & Fonts
+
+Mọi plugin Godot bên thứ ba trong `project/addons/` (nếu có) và font chữ trong `project/assets/fonts/` tuân theo giấy phép gốc đi kèm của tác giả tương ứng.

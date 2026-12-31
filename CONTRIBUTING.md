@@ -1,6 +1,8 @@
-# Quy Định Làm Việc Với Repo (CONTRIBUTING) — GameJam27_Numberous
+# Quy Định Làm Việc Với Repo (CONTRIBUTING) — Team Numberous
 
-Tài liệu này áp dụng cho toàn bộ **7 thành viên (4 Dev + 3 Art)** nhằm đảm bảo repo sạch, **không conflict `.tscn`/`.uid`**, và nhánh `main` **luôn chạy được** trong suốt giai đoạn chuẩn bị lẫn 60 tiếng Offline Game Jam.
+Tài liệu này là sổ tay quy trình cho **Team Numberous** (**7 thành viên: 4 Dev + 3 Art**) trong repo `GameJam27_Numberous`, nhằm đảm bảo lịch sử Git sạch, **không conflict `.tscn`/`.uid`**, và nhánh `main` **luôn chạy được** trong suốt giai đoạn chuẩn bị lẫn 60 tiếng Offline Game Jam.
+
+> **Dành cho bạn đọc bên ngoài:** Repository được mở công khai theo tinh thần *Open Development*. Chúng tôi rất hoan nghênh góp ý qua Issues hoặc PR sửa lỗi tài liệu; trong giai đoạn thi đấu Game Jam (24/01 – 26/01), các nhánh phát triển gameplay/asset chính do 7 thành viên Team Numberous trực tiếp phụ trách. Vui lòng tuân thủ [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md).
 
 ---
 
@@ -12,7 +14,7 @@ Tài liệu này áp dụng cho toàn bộ **7 thành viên (4 Dev + 3 Art)** nh
 | `dev` | Nhánh tích hợp chung (nếu team dùng luồng tích hợp trước khi merge `main`) | Đồng bộ thường xuyên từ `main`, merge vào `main` theo milestone. |
 | `dev<1-4>/<short-task>` | Nhánh feature của từng Dev (vd: `dev1/player-movement`, `dev3/cel-shader`) | Sống ngắn (2–6 tiếng), xong là PR/merge và xóa nhánh. |
 | `art<1-3>/<short-task>` | Nhánh asset / level art của từng Artist (vd: `art1/island-props`, `art2/hero-rig`) | Chỉ chạm vùng `assets/` hoặc `scenes/levels/env_art_*.tscn`. |
-| `docs/<topic>` | Cập nhật tài liệu GDD, kế hoạch, breakdown | Merge nhanh khi hoàn tất. |
+| `docs/<topic>` | Cập nhật tài liệu GDD, concept (`concepts/`), kế hoạch, breakdown | Merge nhanh khi hoàn tất. |
 | `hotfix/<issue>` | Sửa lỗi khẩn cấp trên `main` | Test chạy sạch rồi merge ngay. |
 
 ---

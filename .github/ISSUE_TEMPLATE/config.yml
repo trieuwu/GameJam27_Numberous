@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Hướng dẫn đóng góp & Quy trình Godot 4 (CONTRIBUTING)
+    url: https://github.com/trieuwu/GameJam27_Numberous/blob/main/CONTRIBUTING.md
+    about: Đọc trước quy tắc nhánh, Git LFS và chống conflict .tscn/.uid của Team Numberous.
+  - name: Danh sách đội hình & Nhật ký Kickoff (TEAM)
+    url: https://github.com/trieuwu/GameJam27_Numberous/blob/main/TEAM.md
+    about: Xem phân vai 7 thành viên và các quyết định kỹ thuật đã chốt.

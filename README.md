@@ -1,60 +1,148 @@
-# Game Jam 2027 (24/01 – 26/01) — Bộ Tài Liệu Nghiên Cứu & Kế Hoạch Tác Chiến
+<div align="center">
 
-> **Bối cảnh:** Offline Game Jam **2.5 ngày (~60 tiếng)** từ **24/01 đến 26/01** (Theme công bố lúc bắt đầu).  
-> **Đội hình:** **7 Veteran** (**4 Dev + 3 Art**).  
-> **Engine:** **Godot 4** (chốt phiên bản stable cụ thể trong buổi Kickoff).  
-> **Luật BTC:** Chỉ yêu cầu **có sản phẩm chơi được** (linh hoạt tối đa trong việc chuẩn bị sẵn framework, shader, rig, pipeline trước giờ G).  
-> **Mục tiêu kép:**
-> 1. Tạo ra một sản phẩm **đậm chất thủ công (Anti-AI Slop)** — có gu thẩm mỹ rõ ràng, cảm giác tay sướng, có linh hồn con người.
-> 2. **Đủ tầm đưa vào CV Senior GameDev & Senior GameArt** (có chiều sâu kỹ thuật, Art Direction nhất quán, và tư liệu breakdown chuẩn studio).
+# TEAM NUMBEROUS — GAME JAM 2027
+
+**Deliberate Human Craft · Godot 4 · 60-Hour Offline Game Jam (24/01 – 26/01)**
+
+[![Team](https://img.shields.io/badge/Team-Numberous_(7_Veterans)-ff5e3a?style=for-the-badge)](./TEAM.md)
+[![Engine](https://img.shields.io/badge/Engine-Godot_4-478cbf?style=for-the-badge&logo=godotengine&logoColor=white)](./docs/03_godot4_tech_and_art_pipeline.md)
+[![Craft](https://img.shields.io/badge/Philosophy-Anti--AI_Slop_%7C_Human_Craft-3ee6b0?style=for-the-badge)](./docs/01_visual_styles_and_anti_ai_slop.md)
+[![License](https://img.shields.io/badge/License-MIT_Code_%7C_ARR_Assets-f6c453?style=for-the-badge)](./LICENSE)
+
+*Kho tài liệu nghiên cứu, kiến trúc kỹ thuật, pipeline mỹ thuật và mã nguồn phát triển mở của **Team Numberous** cho chiến dịch **Offline Game Jam 2027**.*
+
+[Tài Liệu Nghiên Cứu](#-thư-viện-tài-liệu--nghiên-cứu) ·
+[Concept Lab](#-concept-lab--phân-tích-cốt-truyện) ·
+[Tech & Art Pipeline](#-kiến-trúc-kỹ-thuật--art-pipeline) ·
+[Lộ Trình](#-lộ-trình-chiến-dịch-3112--0202) ·
+[Đội Hình](./TEAM.md) ·
+[Quy Trình Đóng Góp](./CONTRIBUTING.md)
+
+</div>
 
 ---
 
-## Mục Lục Tài Liệu
+## 1. Tầm Nhìn & Tuyên Ngôn (Vision & Manifesto)
 
-| File | Nội dung chính | Đối tượng ưu tiên |
+**Team Numberous** gồm **7 thành viên kỳ cựu (4 Dev + 3 Art)** cùng nhau chuẩn bị bài bản trước giờ G và tác chiến trong **60 giờ Offline Game Jam (24/01 – 26/01)**.
+
+Repository này được xây dựng theo tinh thần **Open Development** với **mục tiêu kép**:
+1. **Sản phẩm đậm chất thủ công (Anti-AI Slop):** Giữa làn sóng sản phẩm sinh tự động bóng bẩy nhưng vô hồn, chúng tôi đặt cược vào *Deliberate Human Craft* — phong cách thị giác có gu rõ rệt, thiết kế cảm giác tay sắc bén (*game feel*), cốt truyện và âm thanh mang linh hồn con người.
+2. **Chất lượng chuẩn Studio & CV Senior (GameDev / Tech Art / GameArt):** Không chỉ làm "xong để nộp", mọi trục từ kiến trúc mã nguồn, custom shader, Blender → `.glb` pipeline cho đến tư liệu breakdown *Hour 4 → Hour 60* đều được thiết kế ở tiêu chuẩn đưa thẳng vào portfolio Senior.
+
+---
+
+## 2. Đội Hình — Team Numberous (4 Dev + 3 Art)
+
+> Chi tiết tên thành viên, GitHub/ArtStation/Portfolio và nhật ký chốt quyết định Kickoff được cập nhật tại **[TEAM.md](./TEAM.md)**.
+
+| Trục | Vai trò | Phạm vi phụ trách chính |
 | :--- | :--- | :--- |
-| [01_visual_styles_and_anti_ai_slop.md](./docs/01_visual_styles_and_anti_ai_slop.md) | Phân tích làn sóng **Anti-AI Slop (2025–2026)** & so sánh 6 phong cách thị giác tối ưu cho Godot 4 (gồm **3D Low-Poly / 3D-Pixel kiểu Megabonk**, PSX Lo-Fi, Cel-Shaded/Ink, 2.5D Diorama...). | Cả team (trọng tâm Art + Tech Art) |
-| [02_game_ideas_and_theme_adapters.md](./docs/02_game_ideas_and_theme_adapters.md) | **8 Archetype Game Idea tổng thể** có chiều sâu Senior CV + bộ công thức **Theme Twist** để bẻ lái theo bất kỳ đề bài nào của BTC trong 60 phút đầu jam. | Cả team (Design + Dev + Art) |
-| [03_godot4_tech_and_art_pipeline.md](./docs/03_godot4_tech_and_art_pipeline.md) | Nghiên cứu kỹ thuật **Godot 4** (4.4 → 4.8): Jolt Physics, Stencil, Compositor, **3D Pixel Art SubViewport + Camera Snapping**, Shader mẫu (Cel/Outline/Dither/PSX), **Git Workflow chống conflict `.tscn`/`.uid`**, và **Blender → `.glb` Pipeline**. | 4 Dev + Tech Art + 3 Art |
-| [04_master_plan_and_warmup_projects.md](./docs/04_master_plan_and_warmup_projects.md) | Lộ trình chi tiết **30/12 → 21/01**, kịch bản **60h Offline Jam**, **Brief 3 Dự án Warm-up** (Dev Toy, Art Look-Dev Diorama, Mini-Jam 7 người) và **Checklist đóng gói CV Senior**. | Cả team (Lead / Producer / Member) |
-| [kickoff_deck.html](./docs/kickoff_deck.html) | Slide trình chiếu buổi **Kickoff Team** (mở trực tiếp bằng trình duyệt). | Cả team |
-| [CONTRIBUTING.md](./CONTRIBUTING.md) | Quy định làm việc với Repo: **Branch / Commit / Pull / Push / Merge**, Git LFS & 5 quy tắc sắt chống conflict `.tscn`/`.uid` trên Godot 4. | Cả team (Bắt buộc đọc) |
+| **Dev #1** | Core Gameplay & Game Feel | Character Controller, Core Verb, Input, Hitstop / Juice, Camera Feel |
+| **Dev #2** | Architecture, Core Kit & Tools | Game Loop, `EventBus`, Data `Resource`, `SceneFlow`, Build/Export Tools |
+| **Dev #3** | Tech Art & Rendering Bridge | 3D-Pixel `SubViewport`, Cel / Outline / Dither Shaders, Lighting & VFX |
+| **Dev #4** | Systems, Narrative/UI & Audio | Dialogue/Narrative Systems, AI/Puzzle Logic, Diegetic UI, Audio Mixer & QA |
+| **Art #1** | Art Director & Environment Lead | Color Script, Lighting Mood, Modular Environment Kit, Visual Consistency |
+| **Art #2** | Hero Character & Animation Lead | Nhân vật chính, Hero Props, Silhouette, Rigging & Keyframe Animation |
+| **Art #3** | Props, VFX, UI & Key Art | Interactive Props, VFX Assets, Stylized UI, Typography, Key Art & Cover |
 
-## Kho Concept & Phân Tích Cốt Truyện (`concepts/`)
+*Vai kiêm nhiệm điều phối:* **Creative Tie-breaker** · **Scope Killer / Timekeeper** · **Narrative Lead** · **Audio Direction**.
 
-| Concept | Tài liệu | Nội dung chính |
+---
+
+## 3. Thư Viện Tài Liệu & Nghiên Cứu
+
+| Tài liệu | Nội dung chính | Trọng tâm |
 | :--- | :--- | :--- |
-| **No.1** | [story_analysis.md](./concepts/no1/story_analysis.md) ([bản gốc .docx](./concepts/no1/game_Story_concept_no1.docx)) | Phân tích chuyển thể cốt truyện ***Neo-Thăng Long 2822 — Vườn Địa Đàng & Ghost Runner*** (Việt-Biopunk Narrative Adventure: cấu trúc 5 hồi, tuyến nhân vật, cơ chế từ lore, định hướng Art/Color Script & phạm vi triển khai). |
+| [01_visual_styles_and_anti_ai_slop.md](./docs/01_visual_styles_and_anti_ai_slop.md) | Định vị **Anti-AI Slop (2025–2027)** & ma trận so sánh **6 phong cách thị giác** tối ưu cho Godot 4 (3D Low-Poly + Pixel Tex, 3D Pixel Art SubViewport, PSX Lo-Fi, Cel-Shaded/Ink, 2.5D Diorama, 2D Handcrafted). | Art + Tech Art + Lead |
+| [02_game_ideas_and_theme_adapters.md](./docs/02_game_ideas_and_theme_adapters.md) | **9 Archetype Game Idea** (ưu tiên thảo luận hướng **Story-Rich / Narrative Craft** & chiều sâu systemic) + công thức **Theme Twist 60 phút đầu** và tiêu chuẩn *Screenshot Hook*. | Cả team |
+| [03_godot4_tech_and_art_pipeline.md](./docs/03_godot4_tech_and_art_pipeline.md) | Kiến trúc **Godot 4** (Jolt Physics, Physics Interpolation, Stencil, Shader Baker), **3D Pixel SubViewport + Sub-Pixel Camera Snapping**, 4 shader cốt lõi, **Git Zero-Conflict `.tscn`/`.uid`**, **Blender → `.glb` Pipeline** & **Godot Jam Core Kit**. | 4 Dev + 3 Art |
+| [04_master_plan_and_warmup_projects.md](./docs/04_master_plan_and_warmup_projects.md) | Lộ trình **3 tuần chuẩn bị + 2 ngày Buffer**, Brief **3 dự án Warm-up** (Dev Core Kit Toy, Art Look-Dev Diorama, 1-Day Mini-Jam 7 người), kịch bản **60h Offline Jam** & **Checklist đóng gói CV Senior**. | Cả team |
+| [kickoff_deck.html](./docs/kickoff_deck.html) | Slide trình chiếu **Team Numberous Kickoff** (HTML độc lập, mở trực tiếp trên trình duyệt; phím `←` `→`, `G` xem lưới, `F` toàn màn hình). | Cả team |
+| [CONTRIBUTING.md](./CONTRIBUTING.md) | Quy ước Branching, Conventional Commits, Pull/Push/Merge, Git LFS & **5 quy tắc sắt chống conflict Godot 4**. | Cả team (Bắt buộc) |
+| [TEAM.md](./TEAM.md) | Danh sách đội hình 7 người, liên kết portfolio và bảng ghi nhận 5 quyết định chốt tại buổi Kickoff. | Cả team |
 
-## Cấu Trúc Repository
+---
+
+## 4. Concept Lab & Phân Tích Cốt Truyện
+
+Kho lưu trữ các phôi ý tưởng và phân tích chuyển thể game để team nghiên cứu trước giờ G hoặc phát triển thành dự án indie sau jam:
+
+| Concept | Tài liệu phân tích | Tóm tắt |
+| :--- | :--- | :--- |
+| **No.1** | [story_analysis.md](./concepts/no1/story_analysis.md) *(nguồn gốc: [game_Story_concept_no1.docx](./concepts/no1/game_Story_concept_no1.docx))* | ***Neo-Thăng Long 2822 — Vườn Địa Đàng & Ghost Runner***: Phân tích chuyển thể truyện ngắn Việt-Biopunk thành Narrative Adventure (cấu trúc 5 hồi, tuyến nhân vật Lyra & Ghosthost, 7 cơ chế sinh ra từ lore như *Thở – Đau vs. Ảo Giác Psychedelis*, Color Script 6 giai đoạn & 3 phương án scoping). |
+
+---
+
+## 5. Kiến Trúc Kỹ Thuật & Art Pipeline
+
+- **Engine & Physics:** **Godot 4** (khóa 1 phiên bản stable portable cho cả 7 máy — xem [TEAM.md](./TEAM.md)), bật **Jolt Physics** & **3D Physics Interpolation**.
+- **Rendering Targets:** Ưu tiên **Forward+** (PC Windows — đầy đủ `CompositorEffect`, Stencil, Volumetric Fog, Shader Baker) hoặc **Compatibility** (nếu yêu cầu WebGL Single-Threaded).
+- **Shader & Look-Dev Toolkit:**
+  - `SubViewport` 3D Pixel Art (`320×180` / `480×270` / `640×360`, Nearest Filter, tắt MSAA) + **Orthographic Sub-Pixel Camera Snapping** khử *pixel swimming*.
+  - Bộ 4 Shader mẫu: Cel-Shading + Bayer 4×4 Dither, PSX Vertex Snapping tùy chỉnh, Screen-Space Depth/Normal Sobel Outline, LUT Color Scripts.
+- **Blender → Godot 4 Pipeline:**
+  - Chỉ commit `.glb` sạch vào `project/assets/models/` (ignore `.blend`, `.psd`...).
+  - Chuẩn hóa `1u = 1m`, hướng trước `+Y` Blender → `-Z` Godot, `Apply All Transforms`, Magic Suffixes (`-col`, `-colonly`, `-convcol`, `-loop`), và quy tắc **New Inherited Scene** (Dev không sửa đè file `.glb`).
+- **Zero-Conflict Team Git Workflow:**
+  - Tách nhỏ mọi thứ bằng **Save Branch As Scene** (tách riêng `level_logic` của Dev và `env_art` của Art), giao tiếp qua `EventBus` + Custom `Resource` (`.tres`).
+  - **Git LFS** cho binary assets (`.glb`, `.png`, `.wav`, `.ogg`, `.ttf`...), luôn commit `.uid` / `.import`, tuyệt đối ignore `.godot/`.
+
+---
+
+## 6. Lộ Trình Chiến Dịch (31/12 – 02/02)
+
+| Giai đoạn | Thời gian | Mục tiêu chính | Trạng thái |
+| :--- | :---: | :--- | :---: |
+| **Phase 0 — Bootstrap** | 30/12 – 31/12 | Tài liệu nghiên cứu, Kickoff Deck, Repo Architecture & Public-Ready Setup | ✅ Hoàn thành |
+| **Week 1 — Foundation & Warm-up** | 31/12 – 05/01 | Khóa Godot 4 & Roles · Dev Core Kit + Prototype · Art 1-Corner Look-Dev Diorama · Chốt Signature Style | 🟡 Đang triển khai |
+| **Week 2 — Mini-Jam Dry Run** | 06/01 – 12/01 | Diễn tập 8–12h đủ 7 người ra Playable Vertical Slice + Post-mortem pipeline | ⬜ Chờ thực hiện |
+| **Week 3 — Hardening & Freeze** | 13/01 – 21/01 | Vá lỗi Dry Run, hoàn thiện Lighting/Color Presets, Audio Prep & **Freeze 20–21/01** | ⬜ Chờ thực hiện |
+| **Buffer** | 22/01 – 23/01 | Nghỉ ngơi hồi sức & Pre-flight check 7 máy | ⬜ Chờ thực hiện |
+| **60h Offline Game Jam** | 24/01 – 26/01 | Theme Twist → Greybox (6h) → Vertical Slice (24h) → Feature Freeze (42h) → Ship (60h) | ⬜ Chờ thực hiện |
+| **Post-Jam & CV Breakdown** | 27/01 – 02/02 | Polish patch, video 60s, Tech/Art Breakdown Case Study | ⬜ Chờ thực hiện |
+
+---
+
+## 7. Cấu Trúc Repository & Quick Start
 
 ```text
 GameJam27_Numberous/
-├── concepts/          # Các phôi cốt truyện & phân tích chuyển thể (no1, no2, ...)
-├── docs/              # Tài liệu nghiên cứu, kỹ thuật Godot 4, kế hoạch & Kickoff Deck
-├── project/           # (Sẽ khởi tạo ở Tuần 1) Source project Godot 4 & Jam Core Kit
+├── concepts/          # Kho phôi cốt truyện & phân tích chuyển thể (no1, no2, ...)
+├── docs/              # Bộ tài liệu nghiên cứu, pipeline Godot 4 & Kickoff Deck
+├── project/           # (Khởi tạo ở Tuần 1) Godot 4 Project & Jam Core Kit
 ├── .github/           # Pull Request & Issue Templates
-├── CONTRIBUTING.md    # Quy định Git workflow & pipeline Godot 4 cho 7 người
-├── .gitattributes     # Chuẩn hóa LF & cấu hình Git LFS cho binary game assets
-├── .editorconfig      # Chuẩn định dạng code (GDScript/Shader/Docs) trên cả 7 máy
+├── CHANGELOG.md       # Nhật ký phiên bản & mốc tiến độ
+├── CODE_OF_CONDUCT.md # Quy chuẩn ứng xử cộng đồng
+├── CONTRIBUTING.md    # Sổ tay Git workflow & quy tắc chống conflict Godot 4
+├── LICENSE            # Dual License (MIT Code / All Rights Reserved Assets)
+├── SECURITY.md        # Chính sách báo cáo bảo mật & bản quyền
+├── TEAM.md            # Đội hình Team Numberous & nhật ký chốt Kickoff
+├── .editorconfig      # Chuẩn hóa định dạng code trên 7 máy
+├── .gitattributes     # Chuẩn LF & cấu hình Git LFS
 └── .gitignore         # Chặn .godot/, file nguồn nặng (.blend/.psd), build & file cục bộ
 ```
 
+### Clone & Setup Nhanh
+```bash
+git clone https://github.com/trieuwu/GameJam27_Numberous.git
+cd GameJam27_Numberous
+git lfs install
+git lfs pull
+```
+- Mở [docs/kickoff_deck.html](./docs/kickoff_deck.html) trực tiếp bằng trình duyệt để xem slide Kickoff.
+- Đọc [CONTRIBUTING.md](./CONTRIBUTING.md) trước khi tạo nhánh hoặc mở Pull Request.
+
 ---
 
-## 5 Quyết Định Cần Chốt Ngay Trong Buổi Kickoff (31/12 – 02/01)
+## 8. Bản Quyền (License)
 
-1. **Khóa phiên bản Godot 4 & Renderer:**
-   - Chọn 1 bản stable duy nhất cho cả 7 máy (vd: Godot 4.6 / 4.7 / 4.8 — test ổn định trước khi chốt).
-   - Chốt mục tiêu xuất bản: **PC (Windows) là bản chính (Forward+)** để tối đa đồ họa/shader, hay **WebGL (itch.io) chạy Compatibility**? *(Chi tiết xem File 03).*
-2. **Chọn 1–2 ứng viên Phong cách Thị giác để Team Art làm Demo Test Tuần 1:**
-   - Đề xuất test thực chiến 2 hướng đối trọng trong 1 cảnh diorama nhỏ: **3D Low-Poly / 3D-Pixel (kiểu Megabonk / A Short Hike)** vs **Stylized Cel-Shaded / PSX Atmospheric**.
-3. **Chốt phân vai 7 người + 2 vai điều phối kiêm nhiệm:**
-   - 1 **Creative Tie-breaker** (quyền chốt cuối khi tranh cãi > 10 phút).
-   - 1 **Scope Killer / Timekeeper** (canh mốc giờ, cắt feature không thương tiếc).
-   - Phân rõ ai là **Dev #3 (Tech Art / Shader Bridge)** và ai phụ trách **Audio Direction**.
-4. **Chốt lịch Mini-Jam Dry Run (Tuần 2 — dự kiến 10/01 hoặc 11/01):**
-   - 8–12 tiếng chạy thử toàn bộ 7 người từ ý tưởng đến bản build chơi được.
-5. **Chốt danh sách "Vũ khí chuẩn bị sẵn" trước 21/01:**
-   - Vì luật BTC chỉ cần có sản phẩm, team có lợi thế khổng lồ: chuẩn bị sẵn **Jam Core Kit (Godot)**, **Shader & Lighting Presets**, **Base Rig/Controller**, **Audio/Foley Toolkit** để 60 tiếng jam dồn 100% sức lực vào **ý tưởng, level design, art thủ công và polish**.
+Dự án áp dụng **Dual Licensing** (chi tiết xem [LICENSE](./LICENSE)):
+- **Mã nguồn, shader, tools & tài liệu kỹ thuật:** Phát hành theo **MIT License**.
+- **Cốt truyện gốc (`concepts/`), mỹ thuật 2D/3D, animation & âm thanh (`project/assets/`):** **All Rights Reserved** — thuộc quyền sở hữu của **Team Numberous** và các tác giả tương ứng.
+
+---
+
+<div align="center">
+  <sub>Built with deliberate human craft by <strong>Team Numberous</strong> · Game Jam 2027</sub>
+</div>

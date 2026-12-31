@@ -1,4 +1,4 @@
-## Mô tả thay đổi (What & Why)
+## Mô tả thay đổi (Team Numberous — What & Why)
 - 
 
 ## Loại thay đổi
